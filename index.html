@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кухни РИМИ на заказ в Санкт-Петербурге | Официальный дилер</title>
+<meta name="description" content="Кухни РИМИ на заказ в Санкт-Петербурге: индивидуальные размеры, фасады со сложной фрезеровкой, керамика и стекло, классические и современные модели.">
+<style>
+@font-face{font-family:Roboto;font-weight:300;src:url(fonts/roboto-cyrillic-300-normal.woff2) format("woff2");unicode-range:U+0400-04FF}
+@font-face{font-family:Roboto;font-weight:400;src:url(fonts/roboto-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0400-04FF}
+@font-face{font-family:Roboto;font-weight:400;src:url(fonts/roboto-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF}
+@font-face{font-family:"Roboto Condensed";font-weight:700;src:url(fonts/roboto-condensed-cyrillic-700-normal.woff2) format("woff2");unicode-range:U+0400-04FF}
+@font-face{font-family:"Roboto Condensed";font-weight:700;src:url(fonts/roboto-condensed-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF}
+@font-face{font-family:Unbounded;font-weight:500;src:url(fonts/unbounded-cyrillic-500-normal.woff2) format("woff2")}
+:root{--black:#000;--grey:#5A575A;--red:#E74406;--paper:#f4f2ee;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--paper)}
+html.lenis{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:Roboto,Arial,sans-serif;color:var(--black);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.cond{font-family:"Roboto Condensed",Arial Narrow,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+
+/* логотип из слоёв */
+.logo{position:relative;display:block;aspect-ratio:638/139}
+.logo svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.logo .ltr,.logo .tri{position:absolute;left:11.9%;top:23%;width:76.3%;height:54.7%}
+.logo .ltr img,.logo .tri img{width:100%;height:100%;display:block}
+.logo .tri{transform-origin:50% 100%}
+
+/* заставка */
+
+/* шапка */
+header{position:fixed;top:0;left:0;right:0;z-index:50;height:104px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,4vw,64px);transition:background .5s,backdrop-filter .5s,height .5s var(--ease),box-shadow .5s}
+header.solid{background:rgba(244,242,238,.78);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);height:84px;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+header .logo{width:200px;transition:width .6s var(--ease)}
+header.solid .logo{width:168px}
+nav{display:flex;gap:clamp(22px,3.2vw,48px)}
+nav a{position:relative;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:8px 0}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--black);transform:scaleX(0);transform-origin:right;transition:transform .6s var(--ease)}
+nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.cta{position:relative;display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 26px;background:var(--black);color:#fff;font-size:12px;letter-spacing:.16em;text-transform:uppercase;overflow:hidden;border-radius:2px;will-change:transform}
+.cta i{position:absolute;inset:0;background:var(--red);transform:translateY(101%);transition:transform .6s var(--ease)}
+.cta:hover i{transform:translateY(0)}
+.cta span{position:relative}
+.cta b{position:relative;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:8px solid var(--red);transition:border-top-color .4s}
+.cta:hover b{border-top-color:#fff}
+.hdr-in{opacity:0;transform:translateY(-14px)}
+
+
+header .cta{height:54px;padding:0 24px 0 28px;background:transparent;color:var(--black);border:2.5px solid #141414;border-radius:9px;font-family:Unbounded,Arial,sans-serif;font-weight:500;font-size:12px;letter-spacing:.1em;gap:16px;transition:color .5s,border-color .5s}
+header .cta i{background:var(--black)}
+header .cta:hover{color:#fff}
+header .cta .ar{position:relative;width:22px;height:12px;flex:none}
+header .cta .ar::before{content:"";position:absolute;left:0;right:2px;top:50%;height:2px;margin-top:-1px;background:currentColor}
+header .cta .ar::after{content:"";position:absolute;right:1px;top:50%;width:8px;height:8px;margin-top:-4px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg)}
+header .cta .ar{transition:transform .6s var(--ease)}
+header .cta:hover .ar{transform:translateX(5px)}
+@media(max-width:820px){header .logo{width:150px}header.solid .logo{width:130px}header .cta{height:46px;padding:0 16px;font-size:10px}}
+
+.cta.solid{background:var(--black);color:#fff;border:2.5px solid var(--black);border-radius:9px;font-family:Unbounded,Arial,sans-serif;font-weight:500;font-size:12px;letter-spacing:.1em;gap:16px;padding:0 24px 0 28px;height:54px}.cta.solid i{background:var(--red)}.cta.solid .ar{position:relative;width:22px;height:12px;flex:none}.cta.solid .ar::before{content:"";position:absolute;left:0;right:2px;top:50%;height:2px;margin-top:-1px;background:currentColor}.cta.solid .ar::after{content:"";position:absolute;right:1px;top:50%;width:8px;height:8px;margin-top:-4px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg)}
+/* первый экран */
+.hero{position:relative;height:100vh;min-height:640px;padding:116px clamp(20px,4vw,64px) clamp(20px,4vw,48px);background:var(--paper)}
+.stage{position:relative;width:100%;height:100%;overflow:hidden;background:#d9d5ce;border-radius:3px}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .fallback{position:absolute;inset:0;background:center/cover no-repeat;display:none}
+.stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,0) 26%)}
+.grain{position:absolute;inset:-50%;z-index:3;pointer-events:none;opacity:.07;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");animation:g 1.2s steps(6) infinite}
+@keyframes g{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+.copy{position:absolute;z-index:4;left:clamp(18px,2.4vw,36px);right:clamp(18px,2.4vw,36px);bottom:clamp(16px,2.6vh,30px);color:#fff}
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:0}
+.eyebrow i{width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-top:11px solid var(--red)}
+h1{font-size:clamp(40px,7vw,112px);line-height:.92;font-weight:700;overflow:hidden}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+h1 .ln span{display:block;transform:translateY(112%)}
+h1 em{font-style:normal;color:var(--red)}
+.sub{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.sub p{max-width:440px;font-size:clamp(14px,1.15vw,17px);line-height:1.55;font-weight:300;opacity:0;color:rgba(255,255,255,.88)}
+.models{display:flex;gap:clamp(14px,2vw,34px);opacity:0}
+.models span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.scroll{position:absolute;z-index:4;right:clamp(14px,1.8vw,28px);top:50%;display:flex;flex-direction:column;align-items:center;gap:14px;color:#fff;font-size:11px;letter-spacing:.3em;text-transform:uppercase;writing-mode:vertical-rl;opacity:0}
+.scroll i{width:1px;height:70px;background:rgba(255,255,255,.35);position:relative;overflow:hidden;display:block}
+.scroll i::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--red);animation:s 1.8s var(--ease) infinite}
+@keyframes s{to{top:110%}}
+
+
+/* общие блоки */
+section.blk{padding:clamp(80px,12vh,160px) clamp(20px,4vw,64px)}
+.kick{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--grey);margin-bottom:22px}
+.kick i{width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-top:9px solid var(--red)}
+.h2{font-size:clamp(34px,5.2vw,84px);line-height:.96;overflow:hidden}
+.h2 span{display:block;transform:translateY(110%)}
+.lead{max-width:520px;margin-top:22px;color:var(--grey);font-size:clamp(15px,1.2vw,18px);line-height:1.6;font-weight:300}
+/* путешествие */
+/* модели */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,1.6vw,26px);margin-top:clamp(40px,6vh,70px)}
+.card{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#222;border-radius:3px;transform-style:preserve-3d;will-change:transform;cursor:pointer}
+.card img{position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;transition:transform 1.2s var(--ease);will-change:transform}
+.card:hover img{transform:scale(1.06)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.66) 0%,rgba(0,0,0,0) 48%);pointer-events:none}
+.card .glow{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity .6s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(255,236,205,.28),rgba(255,236,205,0) 60%)}
+.card:hover .glow{opacity:1}
+.card .cap{position:absolute;z-index:3;left:clamp(16px,2vw,28px);right:clamp(16px,2vw,28px);bottom:clamp(14px,2vw,26px);display:flex;justify-content:space-between;align-items:flex-end;color:#fff}
+.card .cap b{font-size:clamp(26px,3.2vw,52px);line-height:1}
+.card .cap small{font-size:11px;letter-spacing:.24em;text-transform:uppercase;opacity:.8;display:block;margin-bottom:8px}
+.card .go{width:46px;height:46px;border:1px solid rgba(255,255,255,.5);border-radius:50%;display:grid;place-items:center;transition:background .5s,border-color .5s,transform .6s var(--ease)}
+.card:hover .go{background:var(--red);border-color:var(--red);transform:rotate(-45deg)}
+.card .go::before{content:"";width:12px;height:12px;border-top:2px solid #fff;border-right:2px solid #fff;transform:translate(-2px,0) rotate(45deg) scale(.8)}
+/* салон */
+.salon{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,90px);align-items:stretch;background:#fff}
+.salon .pl{position:relative;min-height:420px;background:#e9e5de;overflow:hidden;border-radius:3px}
+.salon .pl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(.9) brightness(1.05)}
+.salon .pl .badge{position:absolute;left:24px;top:24px;background:var(--black);color:#fff;font-size:12px;letter-spacing:.2em;padding:12px 18px;text-transform:uppercase;display:flex;gap:10px;align-items:center}
+.salon .pl .badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);animation:pl 1.6s infinite}
+@keyframes pl{50%{opacity:.25}}
+.addr{margin-top:26px;font-size:clamp(20px,2vw,30px);line-height:1.2}
+/* формы */
+form{display:grid;gap:14px;margin-top:30px;max-width:520px}
+.f{position:relative}
+.f input,.f select{width:100%;height:58px;border:0;border-bottom:1px solid rgba(0,0,0,.28);background:transparent;padding:18px 0 0;font:400 16px Roboto,Arial;color:var(--black);outline:none;border-radius:0}
+.f label{position:absolute;left:0;top:20px;font-size:14px;color:var(--grey);pointer-events:none;transition:all .35s var(--ease)}
+.f input:focus+label,.f input:not(:placeholder-shown)+label,.f select+label{top:4px;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.f::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.f:focus-within::after{transform:scaleX(1)}
+form .cta{height:56px;justify-content:center;margin-top:10px;border:0;cursor:pointer;font-family:Roboto,Arial}
+.ok{display:none;margin-top:18px;color:var(--grey);font-size:14px}
+.req{background:var(--paper);display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,90px);align-items:start}
+footer{background:#0b0b0b;color:#fff;padding:clamp(50px,8vh,100px) clamp(20px,4vw,64px) 36px}
+footer .row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-end}
+footer .logo{width:170px;filter:invert(1)}
+footer .logo .tri{filter:invert(1)}
+footer p{color:rgba(255,255,255,.6);font-size:14px;line-height:1.6;max-width:360px}
+footer .bot{margin-top:50px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:12px;letter-spacing:.12em;color:rgba(255,255,255,.45);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.salon,.req{grid-template-columns:1fr}}
+
+/* заготовка */
+.next{min-height:70vh;display:grid;place-items:center;color:var(--grey);font-size:14px;letter-spacing:.2em;text-transform:uppercase}
+@media(max-width:820px){nav{display:none}.scroll{display:none}.models{display:none}header .logo{width:112px}}
+@media(prefers-reduced-motion:reduce){.grain{animation:none}}
+.benefits .benefits-list{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px clamp(14px,2.4vw,38px)}.benefits-list b,.benefits-list span{display:block}.benefits-list b{font:700 clamp(16px,1.6vw,21px)/1.16 "Roboto Condensed",Roboto,sans-serif;margin-bottom:6px}.benefits-list li span{color:#5a575a;font:400 14px/1.4 Roboto,sans-serif}.benefits-list li{border-top:2px solid #e74406}@media(max-width:980px){.benefits .benefits-list{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:360px){.benefits .benefits-list{grid-template-columns:1fr}}
+.berezina-credit{display:flex;align-items:center;gap:12px;padding:4px 0 12px;font:400 12px/1.15 Roboto,sans-serif;color:#5a575a}.berezina-mark{display:block;width:110px;height:auto;clip-path:polygon(0 0,100% 0,100% 100%,71% 100%,71% 72%,0 72%);mix-blend-mode:multiply}
+</style>
+
+<style>
+.hero.hero-photo-only{overflow:hidden}.hero-photo-only #gl{pointer-events:none;border:0;border-radius:0}
+#hdr,#hdr.solid{position:sticky;top:0;height:84px;gap:14px;background:#f4f2ee;box-shadow:none;backdrop-filter:none}
+#hdr .hdr-in{opacity:1;transform:none}
+#hdr .logo{width:clamp(112px,13vw,185px);flex:none}
+#hdr nav{gap:clamp(14px,2.4vw,36px)}
+#hdr nav a{letter-spacing:.08em}
+@media(max-width:820px){#hdr nav{display:flex;gap:0}#hdr nav a:not(.catalog-nav):not(.faq-nav){display:none}#hdr nav .catalog-nav{font-size:11px;padding:12px 4px;white-space:nowrap}}
+#hdr a.cta{border:1px solid #a68f72;background:#f2eade;color:#3c3126;box-shadow:none;border-radius:8px;white-space:nowrap;transition:background .22s,border-color .22s,color .22s}
+#hdr a.cta:hover,#hdr a.cta:focus-visible{background:#e8dac7;border-color:#927b61;color:#35291d}
+#hdr a.cta:active{background:#dccbb4;border-color:#806a52;color:#35291d}
+#hdr a.cta:focus-visible{outline:2px solid #806a52;outline-offset:3px}
+#hdr a.cta .ar{transition:transform .28s var(--ease)}
+#hdr a.cta:hover .ar{transform:translateX(3px)}
+.hero.hero-photo-only{height:calc(100vh - var(--hero-header));height:calc(100svh - var(--hero-header));min-height:0;padding:0;width:100%;margin:0;background:transparent}
+
+:root{--hero-header:84px}
+.hero-photo{display:block;width:100%;height:100%;object-fit:cover;border:0;border-radius:0}
+.hero-photo-only #gl:not([data-rendered]){visibility:hidden}
+/* заставка */
+#intro{position:fixed;inset:0;z-index:100;background:var(--paper);display:grid;place-items:center;will-change:transform}
+#intro .logo{width:min(64vw,640px)}
+#intro .note{position:absolute;bottom:6vh;left:0;right:0;text-align:center;color:var(--grey);font-size:12px;letter-spacing:.32em;text-transform:uppercase;opacity:0}
+
+#intro{display:none}html.preview-intro #intro{display:grid}
+@media(prefers-reduced-motion:no-preference){
+ .hero-photo-only .hero-photo{animation:rimi-photo-settle 3.2s cubic-bezier(.19,1,.22,1) both}
+}
+@keyframes rimi-photo-settle{from{transform:scale(1.065)}to{transform:scale(1)}}
+.hero-photo-only .copy{right:auto;max-width:calc(100% - 250px)}
+.hero-photo-only .eyebrow i{flex:none}
+@media(max-width:820px){:root{--hero-header:64px}}
+@media(max-width:680px){
+ .hero-photo-only .copy{left:10px;bottom:15px;max-width:calc(100% - 184px)}
+ .hero-photo-only .eyebrow{gap:7px;letter-spacing:.08em}
+}
+@media(max-width:420px){:root{--hero-header:94px}}
+@media(max-width:340px){.hero-photo-only .copy{max-width:calc(100% - 165px)}}
+
+.hero-photo-only::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,rgba(0,0,0,.5),transparent 26%)}
+.hero-photo-only .copy{pointer-events:none}
+.hero-photo-only .eyebrow{opacity:1;font-size:clamp(14px,1.4vw,22px);font-weight:600;letter-spacing:.09em;line-height:1.35;text-shadow:0 1px 5px #000}
+
+.hero-photo-only .eyebrow i{border-left-width:clamp(9px,1vw,15px);border-right-width:clamp(9px,1vw,15px);border-top-width:clamp(16px,1.65vw,24px)}
+@media(max-width:680px){.hero-photo-only .eyebrow{font-size:clamp(13px,3.25vw,16px);letter-spacing:.055em;line-height:1.22}.hero-photo-only .eyebrow i{border-left-width:9px;border-right-width:9px;border-top-width:15px}}
+#request,#contacts,#salon{scroll-margin-top:94px}
+@media(max-width:820px){
+ #hdr,#hdr.solid{height:64px;padding-inline:clamp(11px,3vw,20px)}
+ #hdr .logo{width:clamp(82px,26vw,112px)}
+ #hdr a.cta{height:44px;padding-inline:clamp(8px,2.5vw,16px);font-family:Roboto,Arial,sans-serif;letter-spacing:.05em;font-size:11px;gap:7px}
+ #hdr a.cta .ar{width:14px}
+ #request,#contacts,#salon{scroll-margin-top:72px}
+}
+
+.faq{padding-block:clamp(50px,7vw,100px);scroll-margin-top:84px}
+.faq-body{max-width:920px;margin-inline:auto}
+.faq h2{font-family:"Roboto Condensed",Roboto,Arial,sans-serif;font-size:clamp(29px,4vw,48px);font-weight:700;line-height:1.12;margin:0 0 28px}
+.faq-list{border-top:1px solid rgba(30,26,22,.20)}
+.faq details{border-bottom:1px solid rgba(30,26,22,.20)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:54px;padding:13px 0;font-size:clamp(15px,1.8vw,19px);font-weight:500;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:0 0 16px;height:16px;background:linear-gradient(currentColor,currentColor) center/14px 1px no-repeat,linear-gradient(currentColor,currentColor) center/1px 14px no-repeat}
+.faq details[open] summary::after{background:linear-gradient(currentColor,currentColor) center/14px 1px no-repeat}
+.faq details p{max-width:68ch;margin:0;padding:0 26px 18px 0;color:#514943;font-size:clamp(14px,1.6vw,16px);line-height:1.6}
+.faq-cta{display:inline-flex;align-items:center;gap:13px;margin-top:25px;padding:12px 16px;border:1px solid #d5c6b7;border-radius:4px;background:#f2eade;color:#29221d;line-height:1.25}
+.faq-cta:hover{background:#e8dac7}
+#hdr .faq-short{display:none}
+@media(max-width:820px){#hdr nav a:not(.catalog-nav):not(.faq-nav){display:none}#hdr nav .faq-nav{display:inline-block;font-size:11px;padding:12px 4px;white-space:nowrap}#hdr .faq-long{display:none}#hdr .faq-short{display:inline}}
+@media(max-width:390px){#hdr,#hdr.solid{padding-inline:8px}#hdr .logo{width:clamp(65px,20vw,82px)}#hdr a.cta{font-size:10px;letter-spacing:0;padding-inline:7px}#hdr a.cta .ar{display:none}}
+
+section.blk.benefits{padding-block:clamp(24px,3vw,44px);background:#f2eee8}
+.benefits h2{margin:0 0 22px;font-family:"Roboto Condensed",Roboto,Arial,sans-serif;font-size:clamp(27px,3.8vw,46px);line-height:1.08;font-weight:700}
+.benefits-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px clamp(18px,3vw,42px);margin:0;padding:0;list-style:none}
+.benefits-list li{border-top:1px solid #c5b6a9;padding-top:12px;font-size:clamp(15px,1.5vw,19px);line-height:1.3}
+@media(max-width:600px){.benefits-list{grid-template-columns:1fr;gap:12px}.benefits h2{margin-bottom:20px}}
+</style>
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&(!location.hash||location.hash==="#top")){document.documentElement.classList.add("preview-intro");setTimeout(function(){document.documentElement.classList.remove("preview-intro");},6000);}</script><link rel="stylesheet" href="hero-contact-fan.css?v=5"><script src="hero-contact-fan.js?v=4" defer></script><link rel="stylesheet" href="cookie.css?v=20261227-review1"><link rel="icon" href="img/logo-triangle.png" type="image/png"><link rel="stylesheet" href="rimi-header-flat.css?v=20261227-review1">
+<link rel="stylesheet" href="rimi-interaction.css?v=footer6"><link rel="stylesheet" href="rimi-lead-preview.css?v=1"><script src="rimi-lead-preview.js?v=1" defer></script><link rel="stylesheet" href="catalog-momentum.css?v=shared4"><link rel="stylesheet" href="hero-gift-pulse.css?v=1"><script defer src="hero-gift-pulse.js?v=1"></script><link rel="stylesheet" href="realized-projects.css?v=20261227-review1"><script src="realized-projects.js?v=9" defer></script><style>
+section#benefits.benefits-page-grid{position:relative;isolation:isolate;display:grid;grid-template-columns:25% 75%;align-items:start;max-width:none;padding:0;box-sizing:border-box;border:0;background:#f2eee8;scroll-margin-top:83px}
+.benefits-page-copy{position:relative;z-index:2;grid-area:1/1;width:calc(100% + clamp(35px,8vw,130px));padding:clamp(72px,13vw,230px) 0 0 clamp(20px,4vw,64px);box-sizing:border-box;pointer-events:none}
+section#benefits.benefits-page-grid h2{max-width:13ch;font-size:clamp(2rem,4vw,4.2rem);margin-bottom:20px}
+.benefits-page-list{list-style:none;padding:0;margin:0 0 23px;display:grid;gap:8px;font-size:clamp(.95rem,1.26vw,1.18rem);line-height:1.35}
+.benefits-page-list li::before{content:"";display:inline-block;width:5px;height:5px;margin:0 9px .22em 0;border-radius:50%;background:#ac4432}
+.benefits-page-grid figure{position:relative;grid-area:1/2;margin:0;min-width:0}
+.benefits-page-grid figure::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#f2eee8 0%,rgba(242,238,232,.94) 3%,rgba(242,238,232,.5) 10%,rgba(242,238,232,.12) 18%,transparent 24%)}
+.benefits-page-grid video{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;background:#f2eee8}
+.benefits-page-grid video:fullscreen{object-fit:contain;background:#000}
+.benefits-page-grid figcaption{position:absolute;z-index:1;right:clamp(18px,3vw,48px);bottom:57px;margin:0;color:#fff;text-shadow:0 1px 3px #201914,0 1px 8px #201914;font-size:.9rem;font-weight:600;pointer-events:none}
+@media(max-width:740px){
+ section#benefits.benefits-page-grid{display:block;min-height:0;padding:0}
+ .benefits-page-copy{width:auto;padding:35px 20px 19px}
+ section#benefits.benefits-page-grid h2{max-width:none;font-size:clamp(1.9rem,8vw,3rem);margin-bottom:14px}
+ .benefits-page-list{margin-bottom:14px;gap:5px}
+ .benefits-page-grid figure{position:relative;inset:auto}
+ .benefits-page-grid figure::after{background:linear-gradient(180deg,#f2eee8 0%,rgba(242,238,232,.53) 4%,transparent 12%)}
+ .benefits-page-grid video{height:auto;aspect-ratio:3/4;object-fit:contain}
+}
+
+@media(min-width:741px){
+ section#benefits.benefits-page-grid{grid-template-columns:minmax(0,1fr) min(51svh,435px,47%);align-items:center;gap:clamp(22px,6vw,90px);padding:clamp(12px,2.4vh,24px) clamp(24px,8vw,150px)}
+ .benefits-page-copy{width:auto;padding:0;justify-self:start}
+ section#benefits.benefits-page-grid h2{font-size:clamp(1.95rem,3.2vw,3.5rem);margin-bottom:17px}
+ .benefits-page-grid figure::after{background:linear-gradient(90deg,#f2eee8 0%,rgba(242,238,232,.5) 4%,rgba(242,238,232,.15) 9%,transparent 15%)}
+}
+</style>
+<link rel="stylesheet" href="rimi-visual-system.css?v=20261227-review1"><link rel="stylesheet" href="rimi-benefits-centered.css?v=20261227-review1"><link rel="stylesheet" href="rimi-email-dialog.css?v=2"><script src="rimi-email-dialog.js?v=1" defer></script></head>
+<body class="home-page">
+
+<div id="intro">
+  <div class="logo" id="introLogo">
+    <svg viewBox="0 0 638 139"><rect id="frame" x="3" y="3" width="632" height="133" rx="9" fill="none" stroke="#141414" stroke-width="6"/></svg>
+    <div class="ltr" id="iLtr"><img src="img/logo-letters.png" alt=""></div>
+    <div class="tri" id="iTri"><img src="img/logo-triangle.png" alt=""></div>
+  </div>
+  <div class="note" id="iNote">Мебельная фабрика</div>
+</div>
+
+<header id="hdr" class="rimi-header-approved">
+  <a href="#" class="logo hdr-in" aria-label="РИМИ">
+    <svg viewBox="0 0 638 139"><rect x="3" y="3" width="632" height="133" rx="9" fill="none" stroke="#141414" stroke-width="7"/></svg>
+    <div class="ltr"><img src="img/logo-letters.png" alt=""></div>
+    <div class="tri"><img src="img/logo-triangle.png" alt=""></div>
+  </a>
+  <nav class="hdr-in"><a class="catalog-nav rimi-glass-link" href="catalog.html?v=nav3">Каталог</a><a class="rimi-glass-link salon-nav" href="#salon">Салон</a><a class="rimi-glass-link designers-nav" href="designers.html">Дизайнеры</a><a class="rimi-contact rimi-glass-link" href="#contacts">Контакты</a><a href="faq.html" class="faq-nav rimi-glass-link" aria-label="Вопросы и ответы">Вопросы</a></nav>
+  <a href="#request" class="cta hdr-in"><span class="rimi-cta-label">Оставить заявку</span><span class="ar"></span></a>
+</header>
+
+<section class="hero hero-photo-only" id="top" aria-label="Монтичели">
+ <img class="hero-photo" src="img/monticelli-8k.jpg" width="7680" height="4300" alt="Кухня Монтичели: полный вид интерьера" fetchpriority="high"><canvas id="gl" aria-hidden="true"></canvas>
+<div id="rimi-pulse-gift" data-rimi-gift><canvas width="2280" height="1450" aria-hidden="true" hidden></canvas><img alt="" width="1200" height="1000" src="img/gift/pulse-higher/closed.webp"><button class="rimi-pulse-hit" type="button" aria-label="Открыть подарок"></button></div>
+ <div class="copy"><div class="eyebrow"><i></i>Официальный дилер фабрики РИМИ</div><h1 class="rimi-hero-title">Кухни РИМИ на заказ в Санкт-Петербурге</h1></div>
+<div class="rimi-quick" data-hero-fan role="group" aria-label="Связаться с РИМИ">
+<a class="rimi-fan-tile mail" href="mailto:rimi.sale@mail.ru?subject=%D0%A1%D0%B0%D0%B9%D1%82%20%D0%A0%D0%98%D0%9C%D0%98%3A%20%D0%BE%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5" aria-label="Написать в РИМИ" title="Написать в РИМИ"><img src="img/contact/fan-mail.webp" alt="" width="260" height="207"></a>
+<a class="rimi-fan-tile phone" href="tel:+79013034034" aria-label="Позвонить в РИМИ: +7 901 303-40-34" title="+7 901 303-40-34"><img src="img/contact/fan-phone.webp" alt="" width="260" height="207"></a>
+<a class="rimi-fan-tile max" href="https://max.ru/u/f9LHodD0cOLqBI8mxk7UxTgN3Qf78vY_V-PVOJ8UgzKeEenQbUmRJdci19A" target="_blank" rel="noopener noreferrer" aria-label="Написать в MAX" title="Написать в MAX"><img src="img/contact/fan-max.webp" alt="" width="260" height="207"></a>
+</div>
+</section>
+
+<section class="blk benefits benefits-centered" id="benefits" aria-labelledby="benefits-title"><div class="benefits-center-heading"><div class="kick cond"><i></i>О фабрике</div><h2 id="benefits-title">Совершенство в деталях</h2><p class="benefits-market-years">Фабрика РИМИ — более 25 лет на рынке</p><aside id="draft-project-support" hidden role="note" style="color:#a62319;border-inline-start:2px solid currentColor;padding:.45em .8em;margin:0 0 1.15rem;font:700 20px/1.35 'Roboto Condensed',Roboto,sans-serif">Сопровождение от проекта до реализации <small style="font:400 14px/1.35 Roboto,sans-serif">· Доработать</small></aside></div><div class="benefits-center-spread"><div class="benefits-center-column"><article class="benefits-center-item"><span class="benefits-center-number">01</span><h3>Уникальность фасадных решений</h3><p>Сложная декоративная фрезеровка, фасады из керамики и стекла. Технологические возможности фабрики РИМИ позволяют воплощать нестандартные дизайнерские решения и создавать мебель с индивидуальным характером.</p></article><article class="benefits-center-item"><span class="benefits-center-number">02</span><h3>Гарантия качества</h3><p>Безопасные материалы и европейская фурнитура. Мебель соответствует требованиям ГОСТ 16371-2014.</p></article></div><figure class="maranella-project" id="maranella-video" aria-labelledby="maranella-caption">
+    <video autoplay muted loop playsinline preload="metadata" tabindex="0" role="button" title="Нажмите для паузы или продолжения" width="936" height="1248" poster="media/projects/maranella-kling.webp" aria-labelledby="maranella-caption">
+      <source src="media/projects/maranella-kling.mp4?v=20261222-slow" type="video/mp4">
+      <a href="media/projects/maranella-kling.mp4?v=20261222-slow">Открыть видео проекта «Маранелла»</a>
+    </video>
+    <figcaption id="maranella-caption">Реализованный проект «Маранелла»</figcaption>
+  </figure><div class="benefits-center-column"><article class="benefits-center-item"><span class="benefits-center-number">03</span><h3>Фабричная сборка</h3><p>Мебельные модули собираются и проклеиваются непосредственно на фабрике, что обеспечивает прочность соединений и точность геометрии.</p></article><article class="benefits-center-item"><span class="benefits-center-number">04</span><h3>Нестандартные решения</h3><p>Современное оборудование с ЧПУ позволяет с высокой точностью изготавливать мебельные модули по индивидуальным размерам и воплощать дизайнерские решения с учётом архитектуры пространства.</p></article></div></div></section>
+
+<section class="blk home-catalog" id="models" aria-labelledby="home-catalog-title">
+  <div class="kick cond"><i></i>Каталог</div>
+  <h2 class="h2 cond" id="home-catalog-title"><span>Выберите свою кухню</span></h2>
+  <div class="tabs" id="tabs" role="group" aria-label="Разделы каталога"></div><h3 class="h1 cond" id="ttl" aria-live="polite">Современные кухни</h3>
+  <p class="catalog-offer" style="max-width:48rem;margin:0 auto .65rem;padding:0 1.25rem;font-size:clamp(.875rem,2vw,1.0625rem);line-height:1.55">Кухни по индивидуальному проекту от фабрики-изготовителя. Никаких посредников — ваша выгода до 30%!</p>
+  <div class="momentum" aria-label="Коллекции РИМИ">
+   <div id="catalog-track" class="momentum-track" role="region" aria-label="Лента моделей" tabindex="0" data-lenis-prevent>
+    <div id="grid" class="momentum-row"></div>
+   </div>
+   <div class="momentum-controls">
+    <button id="catalog-prev" type="button" aria-label="Предыдущая модель">←</button>
+    <output id="catalog-count" aria-live="polite"></output>
+    <button id="catalog-next" type="button" aria-label="Следующая модель">→</button>
+    <button id="catalog-auto" type="button" aria-label="Поставить автолистание на паузу">Ⅱ</button>
+   </div>
+   <p class="momentum-hint">Листайте галерею и нажмите на модель, чтобы посмотреть описание и другие ракурсы.</p>
+  </div>
+
+  <noscript><p><a href="catalog.html">Открыть каталог</a></p></noscript>
+</section>
+<section class="blk home-catalog realized-projects" id="realized-projects" aria-labelledby="realized-title">
+<h2 class="h2 cond" id="realized-title">Реализованные проекты</h2>
+<div class="momentum">
+<div id="realized-track" class="momentum-track" role="region" aria-label="Лента реализованных проектов" tabindex="0" data-lenis-prevent-touch>
+<div class="momentum-row" id="realized-row"></div></div>
+<div class="momentum-controls"><button id="realized-prev" type="button" aria-label="Предыдущий проект">←</button><output id="realized-count" aria-live="polite">1 / 9</output><button id="realized-next" type="button" aria-label="Следующий проект">→</button><button id="realized-pause" type="button" aria-label="Приостановить карусель">Ⅱ</button></div>
+<p class="momentum-hint">Листайте проекты и нажмите на обложку, чтобы рассмотреть кухню крупнее.</p></div>
+</section>
+<dialog id="realized-barona-dialog" class="momentum-modal" aria-labelledby="realized-barona-title">
+<div class="momentum-modal-shell" data-lenis-prevent><button type="button" class="momentum-close" id="realized-barona-close" aria-label="Закрыть фото">×</button><div class="momentum-modal-photo"><img id="realized-barona-image" alt=""></div><div class="momentum-modal-copy"><h2 class="cond" id="realized-barona-title"></h2><p id="realized-project-subtitle"></p><div id="realized-angles" class="momentum-modal-views" aria-label="Ракурсы проекта"><button id="realized-barona-prev" type="button" aria-label="Предыдущий ракурс">←</button><output id="realized-barona-count" aria-live="polite"></output><button id="realized-barona-next" type="button" aria-label="Следующий ракурс">→</button></div><div class="momentum-modal-model-nav" aria-label="Другие проекты"><button id="realized-project-prev" type="button">← Проект</button><button id="realized-project-next" type="button">Проект →</button></div></div></div></dialog>
+
+<section class="blk salon" id="salon">
+ <div class="pl"><img src="img/m-monticelli.jpg" alt=""><div class="badge cond">Скоро открытие</div></div>
+ <div>
+  <div class="kick cond"><i></i>Салон</div>
+  <h2 class="h2 cond"><span>Мебельный</span><span>Континент</span></h2>
+  <p class="lead">Салон РИМИ готовится к открытию. Оставьте контакт, и мы сообщим, когда можно будет прийти и увидеть кухни вживую.</p>
+  <form id="f1" data-lead-preview method="dialog" autocomplete="off"><div class="f"><input id="f1-name" data-lead-name type="text" placeholder=" " maxlength="80" required><label for="f1-name">Имя</label></div><div class="f"><input id="f1-phone" data-lead-phone type="tel" inputmode="tel" placeholder=" " maxlength="26" required><label for="f1-phone">Телефон для обратной связи</label></div><div class="lead-consent"><input type="checkbox" id="f1-consent" required><div><label for="f1-consent">Согласен на обработку персональных данных</label><br><a href="review-rimi-consent.html#opening" target="_blank" rel="noopener">Читать отдельное согласие</a></div></div><p class="lead-privacy"><a href="review-rimi-privacy.html" target="_blank" rel="noopener">Политика обработки персональных данных</a></p><p class="lead-demo-note">Предпросмотр. Используйте тестовые данные: форма ничего не отправляет.</p><button class="cta" type="submit"><i></i><span>Сообщить об открытии</span><b></b></button><p class="lead-demo-status" role="status" hidden></p></form>
+ </div>
+</section>
+
+<section class="blk req" id="request">
+ <div>
+  <div class="kick cond"><i></i>Заявка</div>
+  <h2 class="h2 cond"><span>Подберём</span><span>кухню для вас</span></h2>
+  <p class="lead">Оставьте имя и телефон, выберите модель. Мы свяжемся и всё расскажем.</p>
+ </div>
+ <form id="f2" data-lead-preview method="dialog" autocomplete="off"><div class="f"><input id="f2-name" data-lead-name type="text" placeholder=" " maxlength="80" required><label for="f2-name">Имя</label></div><div class="f"><input id="f2-phone" data-lead-phone type="tel" inputmode="tel" placeholder=" " maxlength="26" required><label for="f2-phone">Телефон для обратной связи</label></div>
+  <div class="f"><select id="selModel"><option>Пока не выбрал</option><option>Монтичели</option><option>Маранелла</option><option>Кристали</option><option>Ланже</option></select><label for="selModel">Модель</label></div>
+  <div class="lead-consent"><input type="checkbox" id="f2-consent" required><div><label for="f2-consent">Согласен на обработку персональных данных</label><br><a href="review-rimi-consent.html#request" target="_blank" rel="noopener">Читать отдельное согласие</a></div></div><p class="lead-privacy"><a href="review-rimi-privacy.html" target="_blank" rel="noopener">Политика обработки персональных данных</a></p><p class="lead-demo-note">Предпросмотр. Используйте тестовые данные: форма ничего не отправляет.</p><button class="cta" type="submit"><i></i><span>Отправить заявку</span><b></b></button><p class="lead-demo-status" role="status" hidden></p></form>
+</section>
+
+<dialog id="catalog-model-preview" class="momentum-modal" aria-labelledby="catalog-model-title">
+ <div class="momentum-modal-shell" data-lenis-prevent>
+  <button type="button" class="momentum-close" aria-label="Закрыть карточку">×</button>
+  <div class="momentum-modal-photo"><img id="catalog-model-image" alt=""></div>
+  <div class="momentum-modal-copy">
+    <h2 id="catalog-model-title" class="cond"></h2>
+    <p id="catalog-model-summary"></p>
+    <div class="momentum-modal-views" aria-label="Другие ракурсы">
+      <button type="button" id="catalog-angle-prev" aria-label="Предыдущий ракурс">←</button>
+      <output id="catalog-angle-count" aria-live="polite"></output>
+      <button type="button" id="catalog-angle-next" aria-label="Следующий ракурс">→</button>
+    </div>
+    <a id="catalog-model-more" class="momentum-model-more">Все ракурсы модели ↗</a>
+    <div class="momentum-modal-model-nav">
+      <button type="button" id="catalog-model-prev" aria-label="Предыдущая модель">← Модель</button>
+      <button type="button" id="catalog-model-next" aria-label="Следующая модель">Модель →</button>
+    </div>
+  </div>
+ </div>
+</dialog>
+<footer id="contacts">
+ <div class="row">
+  <div><a href="index.html" class="footer-logo" aria-label="РИМИ"><img src="img/logo-rimi-white.png" alt="" width="639" height="140"></a></div>
+  <p>Официальный дилер фабрики РИМИ. Классические и современные кухни.</p>
+ </div>
+ 
+ <div class="bot"><span>© РИМИ</span><span>Салон: Мебельный Континент, скоро открытие</span><button type="button" class="rimi-cookie-settings" aria-controls="rimi-cookie">Настройки cookie</button></div>
+ 
+  <div class="rimi-footer-legal"><address>ИП Березина Елена Владимировна<br>ИНН 780620526259 · ОГРНИП 325784700272720<br><a href="mailto:rimi.sale@mail.ru">rimi.sale@mail.ru</a></address><div class="rimi-legal-links"><a href="review-rimi-privacy.html">Политика обработки персональных данных</a><a href="review-rimi-consent.html">Согласие на обработку персональных данных</a></div></div><div class="berezina-credit"><span>Дизайн сайта</span><img class="berezina-mark" src="img/faq/berezina.png" alt="Berezina design" width="1764" height="436"></div>
+</footer>
+
+
+<div id="err" style="position:fixed;left:0;right:0;bottom:0;z-index:999;background:#E74406;color:#fff;font:13px/1.4 Arial;padding:8px 14px;display:none"></div>
+<script>window.onerror=function(m,u,l){var e=document.getElementById('err');e.style.display='block';e.textContent+='Ошибка: '+m+' (строка '+l+') ';};</script>
+<script src="lib/three.bundle.js"></script><script src="lib/gsap.min.js"></script>
+<script src="lib/ScrollTrigger.min.js"></script>
+<script src="lib/lenis.min.js"></script>
+<script>
+(function(){
+gsap.registerPlugin(ScrollTrigger);
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if(!reduce&&document.documentElement.classList.contains('preview-intro')){
+  var tl=gsap.timeline({defaults:{ease:'expo.out'}});
+  var fr=document.getElementById('frame'),len=fr.getTotalLength();
+  gsap.set(fr,{strokeDasharray:len,strokeDashoffset:len});
+  gsap.set('#iLtr',{clipPath:'inset(0 100% 0 0)'});
+  gsap.set('#iTri',{y:-520,rotation:-35,opacity:0,scale:1.6});
+  tl.to(fr,{strokeDashoffset:0,duration:1.5,ease:'power3.inOut'},0.2)
+    .to('#iLtr',{clipPath:'inset(0 0% 0 0)',duration:1.3,ease:'power4.inOut'},0.9)
+    .to('#iTri',{y:0,rotation:0,opacity:1,scale:1,duration:1.35,ease:'elastic.out(1,.55)'},1.7)
+    .to('#iNote',{opacity:1,duration:1},2.3)
+    .to('#intro',{yPercent:-100,duration:1.5,ease:'expo.inOut',onComplete:function(){document.documentElement.classList.remove('preview-intro');}},3.55);
+}
+
+/* плавная прокрутка */
+var lenis=new Lenis({duration:1.25,easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t))}});window.__lenis=lenis;
+
+gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);
+lenis.on('scroll',ScrollTrigger.update);
+
+/* Header state for anchor navigation */
+var hdr=document.getElementById('hdr');
+function hs(){hdr.classList.toggle('solid',(window.scrollY||0)>40)}
+lenis.on('scroll',hs);hs();
+
+/* 3D-сцена первого экрана */
+var cv=document.getElementById('gl'),ren,scene,cam,mat,mesh,mouse={x:0,y:0,tx:0,ty:0},U={zoom:{v:1.28},reveal:{v:0},scroll:{v:0}};
+
+var renderActive=false;
+var hero=document.getElementById('top');
+var pointer=matchMedia('(pointer:fine)').matches;
+
+try{
+  if(reduce)throw new Error('Reduced motion');
+  ren=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:false});
+  ren.setPixelRatio(Math.min(devicePixelRatio,2));
+  if(ren.capabilities.maxTextureSize<7680){ren.dispose();ren=null;fb();}else{scene=new THREE.Scene();cam=new THREE.OrthographicCamera(-1,1,1,-1,0,1);
+  var img=document.querySelector(".hero-photo");function startTexture(){
+    var tex=new THREE.Texture(img);tex.needsUpdate=true;tex.minFilter=THREE.LinearFilter;
+    mat=new THREE.ShaderMaterial({
+      uniforms:{t:{value:tex},res:{value:new THREE.Vector2(1,1)},img:{value:new THREE.Vector2(img.naturalWidth,img.naturalHeight)},
+        zoom:{value:1.28},m:{value:new THREE.Vector2()},time:{value:0},sweep:{value:-1},sc:{value:0}},
+      vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',
+      fragmentShader:[
+      'precision highp float;varying vec2 v;uniform sampler2D t;uniform vec2 res,img,m;uniform float zoom,time,sweep,sc;',
+      'void main(){',
+      ' float ra=res.x/res.y,ia=img.x/img.y;vec2 s=vec2(1.);',
+      ' if(ra>ia)s.y=ia/ra;else s.x=ra/ia;',
+      ' float z=mix(zoom,1.+(zoom-1.)*.28,step(1.05,1./ra));vec2 uv=(v-.5)*s/z+.5;',
+      ' uv+=m*vec2(.018,.012)+vec2(0.,sc*.05);',
+      ' float d=distance(v,vec2(.5,.52));',
+      ' vec2 off=(v-.5)*d*.0022*(1.+abs(m.x)*2.);',
+      ' vec3 c;c.r=texture2D(t,uv+off).r;c.g=texture2D(t,uv).g;c.b=texture2D(t,uv-off).b;',
+      ' float band=smoothstep(.12,0.,abs(v.x*.9+v.y*.35-sweep));',
+      ' c+=band*vec3(1.,.93,.82)*.16;',
+      ' c*=1.-d*.28;',
+      ' gl_FragColor=vec4(c,1.);}'].join('\n')
+    });
+    mesh=new THREE.Mesh(new THREE.PlaneGeometry(2,2),mat);scene.add(mesh);
+    rs();
+    if(started)return;
+    renderActive=true;
+    started=true;
+    gsap.to(U.zoom,{v:1.02,duration:3.2,delay:3.55,ease:'expo.out'});
+    gsap.fromTo(U.reveal,{v:-.6},{v:1.7,duration:2.6,delay:4.2,ease:'power2.inOut'});
+  };
+  img.addEventListener("error",fb,{once:true});
+  if(img.complete&&img.naturalWidth)queueMicrotask(startTexture);else img.addEventListener("load",startTexture,{once:true});}
+}catch(e){fb()}
+function fb(){renderActive=false;mat=null;cv.style.display='none'}
+cv.addEventListener('webglcontextlost',fb);
+var started=false;
+function rs(){if(!ren)return;var w=cv.clientWidth||1,h=cv.clientHeight||1;ren.setSize(w,h,false);if(mat)mat.uniforms.res.value.set(w,h)}
+addEventListener('resize',rs);
+if(pointer)hero.addEventListener('pointermove',function(e){
+  var bounds=hero.getBoundingClientRect();
+  mouse.tx=(e.clientX-bounds.left)/bounds.width*2-1;
+  mouse.ty=(e.clientY-bounds.top)/bounds.height*2-1;
+});
+function loop(now){
+  if(mat&&renderActive){
+    mouse.x+=(mouse.tx-mouse.x)*.05;mouse.y+=(mouse.ty-mouse.y)*.05;
+    mat.uniforms.m.value.set(-mouse.x,mouse.y);
+    mat.uniforms.zoom.value=U.zoom.v+Math.sin(now*.0003)*.01;
+    mat.uniforms.sweep.value=U.reveal.v;
+    mat.uniforms.sc.value=Math.min(1,(window.scrollY||0)/innerHeight);
+    ren.render(scene,cam);cv.dataset.rendered="true";
+  }
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+
+/* заголовки */
+document.querySelectorAll('.h2').forEach(function(h){gsap.to(h.querySelectorAll('span'),{y:0,duration:1.4,stagger:.12,ease:'expo.out',scrollTrigger:{trigger:h,start:'top 85%'}})});
+/* формы (макет) */
+
+/* якоря */
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length<2){e.preventDefault();lenis.scrollTo(0);return}var el=document.querySelector(id);if(el){e.preventDefault();lenis.scrollTo(el,{offset:-60,duration:1.6})}})});
+})();
+</script>
+<script defer src="lib/models-data.js"></script><script defer src="lib/wardrobe-data.js?v=1"></script><script defer src="lib/model-descriptions.js"></script><script defer src="lib/catalog-summaries.js?v=factory1"></script>
+<script src="catalog-momentum.js?v=shared5" defer></script>
+<script src="cookie.js?v=20261227-review1" defer></script>
+<script>(()=>{const v=document.querySelector('#maranella-video video');if(!v)return;const reduced=matchMedia('(prefers-reduced-motion: reduce)');if(reduced.matches)v.pause();reduced.addEventListener('change',()=>{if(reduced.matches)v.pause()});function toggle(){if(v.paused)v.play().catch(()=>{});else v.pause()}v.addEventListener('click',toggle);v.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();toggle()}})})();</script></body>
+</html>
