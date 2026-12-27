@@ -1,0 +1,22 @@
+#realized-projects{scroll-margin-top:calc(var(--hero-header,100px) + 10px)}
+#realized-projects .momentum-tile{padding:0;border:0;border-radius:8px;background:transparent;font:inherit}
+#realized-projects .momentum-caption>small{display:block;margin-top:3px;font-size:16px}
+#realized-projects .is-portrait img{object-position:center 45%}
+#realized-barona-dialog .momentum-modal-photo{height:min(78dvh,880px)}
+@media(max-width:760px){#realized-barona-dialog .momentum-modal-photo{height:min(59dvh,700px)}}
+#realized-pause{font-size:15px;margin-left:4px}
+#realized-barona-dialog [hidden]{display:none}
+
+/* The carousel card contains the model title. In its viewer, only photo and navigation remain. */
+#realized-barona-dialog .momentum-modal-shell{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;overflow:hidden}
+#realized-barona-dialog .momentum-modal-photo{height:min(calc(90dvh - 60px),880px)}
+#realized-barona-dialog .momentum-modal-copy{display:flex;flex-direction:row;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 26px;padding:8px 16px;min-height:60px}
+#realized-barona-title{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap;margin:0!important;padding:0!important}
+#realized-barona-dialog #realized-project-subtitle{display:none!important}
+#realized-barona-dialog .momentum-modal-views,#realized-barona-dialog .momentum-modal-model-nav{justify-content:center;gap:8px}
+@media(max-width:760px){#realized-barona-dialog .momentum-modal-photo{height:min(calc(86dvh - 106px),700px)}#realized-barona-dialog .momentum-modal-copy{min-height:54px;padding:7px 10px;gap:6px 12px}}
+/* The animated photograph is itself the cover. Remove the accidental outer button
+   backing, while clipping the photograph to its rounded visual frame. */
+#realized-projects .momentum-tile{background:transparent!important;border:0!important;box-shadow:none!important;translate:none!important}
+#realized-projects .momentum-tile .momentum-visual{overflow:hidden;clip-path:inset(0 round 8px)}
+#realized-projects .momentum-tile:focus-visible{outline:2px solid #9a351a;outline-offset:1px}

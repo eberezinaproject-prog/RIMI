@@ -1,0 +1,28 @@
+/* Feedback on working controls. Static and disabled tiles are not included. */
+:is(button:not(:disabled),a[href].cta,a[href].rimi-glass-link,a[href].momentum-model-more,a[href].faq-inline,summary):not([aria-disabled="true"]){
+ cursor:pointer;
+ transition:translate .16s ease, box-shadow .16s ease, background-color .16s ease, color .16s ease;
+}
+@media (hover:hover) and (pointer:fine){
+ :is(button:not(:disabled),a[href].cta,a[href].rimi-glass-link,a[href].momentum-model-more,a[href].faq-inline,summary):not([aria-disabled="true"]):hover{
+  translate:0 -2px;background-color:#ffffff30;
+  box-shadow:inset 0 1px 0 #ffffffbf,inset 0 0 0 1px #ffffff57,0 4px 10px #30282423;
+ }
+ .catalog-page .tabs button.on:hover{background-color:#302824}
+ .momentum-tile:hover{--lift:-3px}
+ .momentum-tile:hover .momentum-visual{box-shadow:inset 0 0 0 1px #ffffff8c,0 8px 18px #3028243b}
+}
+:is(button:not(:disabled),a[href].cta,a[href].rimi-glass-link,a[href].momentum-model-more,a[href].faq-inline,summary):not([aria-disabled="true"]):focus-visible{
+ outline:2px solid #973b22;outline-offset:3px;
+}
+:is(button:not(:disabled),a[href].cta,a[href].rimi-glass-link,a[href].momentum-model-more,a[href].faq-inline,summary):not([aria-disabled="true"]):active{
+ translate:0 1px;box-shadow:inset 0 1px 4px #30282438;
+}
+.momentum-tile:active{--lift:1px}
+@media (prefers-reduced-motion:reduce){
+ :is(button,a[href].cta,a[href].rimi-glass-link,a[href].momentum-model-more,a[href].faq-inline,summary):is(:hover,:active){translate:none;transition:none}
+ .momentum-track .momentum-visual{transform:none;transition:none}
+}
+#contacts .berezina-credit,#ftr .berezina-credit{padding:18px 0 0;margin-top:8px;color:#dedad6}
+#contacts .berezina-mark,#ftr .berezina-mark{filter:invert(1) contrast(1.45);mix-blend-mode:screen;translate:0 7px}
+.catalog-offer[hidden]{display:none}

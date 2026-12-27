@@ -1,0 +1,82 @@
+:root {
+  --rimi-heading-font: "Roboto Condensed", Roboto, Arial, sans-serif;
+  --rimi-body-font: Roboto, Arial, sans-serif;
+  --rimi-heading-size: clamp(30px,3.55vw,52px);
+  --rimi-small-size: .9rem;
+  --rimi-control-ink: #322923;
+  --rimi-control-bg: #f2eade;
+  --rimi-control-edge: #947a63;
+  --rimi-control-hover: #e8dac7;
+  --rimi-ui-ease: 180ms ease;
+}
+body {font-family:var(--rimi-body-font)}
+body :is(h1,h2) {
+  font:700 var(--rimi-heading-size)/1.07 var(--rimi-heading-font) !important;
+  letter-spacing:0 !important;
+  text-transform:none !important;
+}
+body h3 {font-family:var(--rimi-heading-font)}
+body :is(figcaption,.dz-hero-caption,.kick,.dz-kicker,.lead-demo-note,.momentum-hint,#realized-project-subtitle) {
+  font:400 var(--rimi-small-size)/1.4 var(--rimi-body-font) !important;
+}
+body :is(.kick,.dz-kicker) {font-weight:700 !important;letter-spacing:.09em;text-transform:uppercase;gap:8px}
+body .kick i, body .dz-kicker-mark::before {width:0;height:0;flex:none;border:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:8px solid #e74406;background:none}
+body :is(button:not(.rimi-pulse-hit,.rimi-fan-tile,.momentum-tile):not(:disabled),a.cta:not(header a),a.dz-btn,a.rimi-glass-link:not(header a),a.momentum-model-more) {
+  font-family:var(--rimi-body-font) !important;
+  color:var(--rimi-control-ink) !important;
+  background:var(--rimi-control-bg) !important;
+  border-color:var(--rimi-control-edge) !important;
+  transition:translate var(--rimi-ui-ease),background-color var(--rimi-ui-ease),box-shadow var(--rimi-ui-ease) !important;
+}
+body :is(button.cta,a.cta) :is(i,.ar,b) {transition:none !important}
+body :is(button.cta,a.cta)>i {display:none !important}
+body :is(button,a.cta) .ar {transform:none !important}
+body :is(button.on, button[aria-pressed="true"],button[role="tab"][aria-selected="true"]) {box-shadow:inset 0 0 0 1px var(--rimi-control-edge);font-weight:700}
+body :is(button.on,button[role="tab"][aria-selected="true"]){text-decoration:underline;text-underline-offset:.2em}
+@media (hover:hover) and (pointer:fine) {
+  body :is(button:not(.rimi-pulse-hit,.rimi-fan-tile,.momentum-tile):not(:disabled),a.cta:not(header a),a.dz-btn,a.rimi-glass-link:not(header a),a.momentum-model-more):not([aria-disabled="true"]):hover {
+    translate:0 -2px;background:var(--rimi-control-hover) !important;box-shadow:0 4px 10px #30282423 !important;
+  }
+}
+body :is(button:not(.rimi-pulse-hit,.rimi-fan-tile,.momentum-tile):not(:disabled),a.cta:not(header a),a.dz-btn,a.rimi-glass-link:not(header a),a.momentum-model-more):not([aria-disabled="true"]):active {translate:0 1px;box-shadow:none !important}
+@media(prefers-reduced-motion:reduce) {
+  body :is(button,a.cta:not(header a),a.dz-btn,a.rimi-glass-link:not(header a),a.momentum-model-more) {transition:none !important;translate:none !important}
+}
+#benefits.benefits-page-grid {--benefits-paper:#f2eee8}
+@media(min-width:741px) {
+  section#benefits.benefits-page-grid {grid-template-columns:1fr 1fr;gap:0;padding:0;min-height:0}
+  #benefits .benefits-page-copy {grid-area:1/1;justify-self:end;width:min(100%,520px);padding:28px clamp(20px,4vw,70px) 28px clamp(22px,5vw,71px)}
+  #benefits .benefits-page-list {font-size:clamp(1rem,1.35vw,1.18rem);gap:10px}
+  #benefits figure {grid-area:1/2;width:100%;isolation:isolate;overflow:hidden}
+  #benefits figure::before {content:"";position:absolute;inset:-22px;z-index:-1;background:linear-gradient(to right,var(--benefits-paper),transparent 38%),url("media/projects/maranella-kling.webp") 50% 52%/cover;filter:blur(16px);opacity:.28;pointer-events:none}
+  #benefits figure::after {inset:0 auto 0 0;width:clamp(25px,7vw,125px);background:linear-gradient(to right,var(--benefits-paper),transparent)}
+  #benefits figure video {width:min(100%,60svh,570px);height:auto;margin-inline:auto;object-fit:contain}
+  #benefits figure video:fullscreen {width:100%;height:100%;background:#000}
+  #benefits figcaption {right:calc(max(0px,(100% - min(60svh,570px))/2) + 12px)}
+}
+@media(min-width:741px){section#benefits.benefits-page-grid{--rimi-benefits-top-gap:clamp(28px,5vh,48px);padding-top:var(--rimi-benefits-top-gap)}}
+/* The approved header is navigation, not a row of content buttons. */
+#hdr.rimi-header-approved nav a.rimi-glass-link{background:transparent!important;box-shadow:none!important;border:0!important;translate:none!important;color:#292522!important}
+#hdr.rimi-header-approved a.cta{border:1px solid #a68f72!important;border-radius:8px!important;background:#f2eade!important}
+#hdr.rimi-header-approved a.cta:hover{background:#e8dac7!important}
+.rimi-dz .dz-kicker-mark::before{content:"";background:none!important;width:0!important;height:0!important;border:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:8px solid #e74406}
+/* Project videos: uncut frame, soft left edge, consistent captions under the image. */
+#benefits .benefits-page-copy .kick{display:flex;align-items:center;color:#713d2e;margin:0 0 15px}
+#benefits .benefits-page-copy{pointer-events:auto}
+#benefits figure{background:transparent;overflow:visible}
+#benefits figure video{width:100%;height:auto;object-fit:contain;display:block;margin:0;background:#f2eee8;cursor:pointer}
+#benefits figure video:focus-visible{outline:2px solid #947a63;outline-offset:3px}
+#benefits figure figcaption{position:static;color:#62584f;text-shadow:none;text-align:right;margin:9px 0 0;letter-spacing:.01em}
+@media(min-width:741px){section#benefits.benefits-page-grid{--movie-w:min(calc((100svh - 138px)*.75),48vw,560px);grid-template-columns:minmax(0,1fr) var(--movie-w);align-items:center;gap:clamp(28px,5vw,100px);padding:clamp(26px,4.2vh,42px) clamp(22px,3vw,54px) clamp(26px,4.2vh,42px) clamp(40px,7vw,125px);min-height:0;background:#f2eee8;overflow:clip}#benefits .benefits-page-copy{width:100%;max-width:490px;padding:0;justify-self:start;align-self:center}#benefits.benefits-page-grid h2{max-width:14ch;margin:0 0 26px}#benefits figure{width:var(--movie-w);justify-self:end;align-self:center;isolation:isolate}#benefits figure video{border-radius:0 6px 6px 0}#benefits figure::before{display:block;position:absolute;inset:0 auto 30px -160px;width:210px;z-index:-1;background:linear-gradient(90deg,#f2eee8,rgba(242,238,232,.4)),url("media/projects/maranella-kling.webp") 50% 50%/cover;filter:blur(19px);opacity:.28;pointer-events:none}#benefits figure::after{display:block;position:absolute;inset:0 auto 30px 0;width:clamp(20px,4vw,70px);background:linear-gradient(90deg,#f2eee8 0%,rgba(242,238,232,.68) 18%,rgba(242,238,232,.18) 58%,transparent 100%);pointer-events:none}}
+@media(max-width:740px){#benefits figure{margin:0 auto 28px;width:min(78vw,420px)}#benefits figure::before,#benefits figure::after{display:none}}
+/* Agreed review adjustments; retain the approved RIMI colours and animations. */
+body .vbtn::before{border-top-color:#322923;border-right-color:#322923}
+body .vbtn{border-color:#947a63!important}
+body :is(form button.cta,form .dz-btn){border-radius:8px;font-size:14px;letter-spacing:.025em;min-height:44px}
+body :is(.lead-consent a,.lead-privacy a){display:inline-block;padding-block:4px;line-height:1.45;font-size:14px}
+body .rimi-hero-title{font:600 clamp(18px,2.2vw,32px)/1.17 var(--rimi-heading-font)!important;margin:7px 0 0;text-shadow:0 1px 5px #000;max-width:23em;overflow:visible}
+footer .rimi-footer-legal{margin-top:20px;display:flex;justify-content:space-between;align-items:flex-start;gap:14px 28px;flex-wrap:wrap;font-size:14px;line-height:1.7;color:#e5dfd9}
+footer .rimi-footer-legal address{font-style:normal}
+footer .rimi-footer-legal a{color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding-block:3px;overflow-wrap:anywhere}
+footer .rimi-legal-links{display:grid;gap:3px}
+@media(max-width:680px){body .rimi-hero-title{font-size:clamp(16px,4.4vw,20px)!important;margin-top:5px}}

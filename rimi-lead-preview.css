@@ -1,0 +1,7 @@
+form[data-lead-preview] .lead-consent{display:flex;gap:12px;align-items:flex-start;margin:14px 0 6px;font:400 15px/1.45 Roboto,sans-serif}
+form[data-lead-preview] .lead-consent input{appearance:auto;width:20px;height:20px;margin:2px 0 0;flex:0 0 20px;accent-color:#e74406;cursor:pointer}
+form[data-lead-preview] .lead-consent label{position:static;pointer-events:auto;font:inherit;color:inherit;cursor:pointer}
+form[data-lead-preview] .lead-privacy,.lead-demo-note{font:400 13px/1.45 Roboto,sans-serif;margin:8px 0 12px}
+form[data-lead-preview] a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.lead-demo-status{margin:12px 0 0;padding:8px 12px;border-inline-start:2px solid #e74406;font:400 14px/1.45 Roboto,sans-serif}
+.lead-demo-status[hidden]{display:none}

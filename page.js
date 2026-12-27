@@ -1,0 +1,18 @@
+(function(){
+var logo='<svg viewBox="0 0 638 139"><rect x="3" y="3" width="632" height="133" rx="9" fill="none" stroke="#141414" stroke-width="7"/></svg><div class="ltr"><img src="img/logo-letters.png" alt=""></div><div class="tri"><img src="img/logo-triangle.png" alt=""></div>';
+var cur=document.body.getAttribute('data-page')||'';
+document.getElementById('hdr').innerHTML='<a href="index.html" class="logo" aria-label="РИМИ">'+logo+'</a>'+
+'<nav><a href="catalog.html?v=nav3" class="catalog-nav rimi-glass-link">Каталог</a><a class="rimi-glass-link salon-nav" href="index.html#salon">Салон</a><a class="rimi-glass-link designers-nav" href="designers.html">Дизайнеры</a><a class="rimi-contact rimi-glass-link" href="index.html#contacts">Контакты</a><a href="faq.html" class="faq-nav rimi-glass-link" aria-label="Вопросы и ответы">Вопросы</a></nav>'+
+'<a href="#request" class="cta" id="hcta"><i></i><span class="rimi-cta-label">Оставить заявку</span><span class="ar"></span></a>';
+document.getElementById('ftr').innerHTML='<div class="row"><div><a href="index.html" class="footer-logo" aria-label="РИМИ"><img src="img/logo-rimi-white.png" alt="" width="639" height="140"></a></div><p>Официальный дилер фабрики РИМИ. Классические и современные кухни.</p></div><div class="bot"><span>© РИМИ</span><span>Салон: Мебельный Континент, скоро открытие</span><button type="button" class="rimi-cookie-settings" aria-controls="rimi-cookie">Настройки cookie</button></div><div class="rimi-footer-legal"><address>ИП Березина Елена Владимировна<br>ИНН 780620526259 · ОГРНИП 325784700272720<br><a href="mailto:rimi.sale@mail.ru">rimi.sale@mail.ru</a></address><div class="rimi-legal-links"><a href="review-rimi-privacy.html">Политика обработки персональных данных</a><a href="review-rimi-consent.html">Согласие на обработку персональных данных</a></div></div><div class="berezina-credit"><span>Дизайн сайта</span><img class="berezina-mark" src="img/faq/berezina.png" alt="Berezina design" width="1764" height="436"></div>';
+if(cur==='designers'){var dzNav=document.querySelector('#hdr .designers-nav');dzNav.classList.add('on');dzNav.setAttribute('aria-current','page')}
+if(cur==='faq'){var faqNav=document.querySelector('#hdr .faq-nav');faqNav.classList.add('on');faqNav.setAttribute('aria-current','page')}
+document.getElementById('hcta').addEventListener('click',function(e){if(!document.getElementById('request')){e.preventDefault();location.href='index.html#request'}});
+if(window.Lenis){var L=new Lenis({duration:1.2});window.__lenis=L;if(window.gsap){gsap.ticker.add(function(t){L.raf(t*1000)});gsap.ticker.lagSmoothing(0)}else{(function r(t){L.raf(t);requestAnimationFrame(r)})(0)}}
+window.tilt=function(c){
+ c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');
+  gsap.to(c,{rotationY:(x-.5)*7,rotationX:-(y-.5)*7,transformPerspective:900,duration:.6,ease:'power3.out'});gsap.to(c.querySelector('img'),{x:-(x-.5)*24,y:-(y-.5)*16,duration:.8,ease:'power3.out'})});
+ c.addEventListener('mouseleave',function(){gsap.to(c,{rotationY:0,rotationX:0,duration:1,ease:'expo.out'});gsap.to(c.querySelector('img'),{x:0,y:0,duration:1,ease:'expo.out'})});
+};
+window.cardHTML=function(m){return '<a class="card" href="model.html?id='+m.id+'"><img src="img/catalog/'+m.id+'/t01.jpg" alt="'+m.name+'" loading="lazy"><div class="glow"></div><div class="cap"><div><small>'+(m.type==='classic'?'Классика':'Современная')+'</small><b class="cond">'+m.name+'</b></div><div class="go"></div></div></a>'};
+})();

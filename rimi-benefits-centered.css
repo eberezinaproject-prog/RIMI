@@ -1,0 +1,31 @@
+/* Centered editorial composition, based on the approved gradient preview. */
+section#benefits.benefits-centered{--benefits-paper:#f2eee8;--movie-w:min(calc(max(280px,100svh - 230px)*.75),40vw,520px);position:relative;isolation:isolate;box-sizing:border-box;overflow:clip;max-width:none;scroll-margin-top:83px;padding:clamp(20px,3.1vh,32px) clamp(24px,4.5vw,86px) clamp(22px,3.4vh,36px);background:radial-gradient(ellipse at 50% 56%,#e7dfd4 0%,#eee9e1 35%,#f2eee8 72%)}
+#benefits.benefits-centered .benefits-center-heading{text-align:center;margin:0 auto 15px}
+#benefits.benefits-centered .benefits-center-heading .kick{display:flex;justify-content:center;align-items:center;color:#713d2e;margin:0 0 7px}
+#benefits.benefits-centered h2{max-width:none;margin:0;color:#292522;text-align:center}
+#benefits.benefits-centered .benefits-center-spread{display:grid;grid-template-columns:minmax(0,320px) var(--movie-w) minmax(0,320px);justify-content:center;align-items:center;gap:clamp(18px,4vw,70px)}
+#benefits.benefits-centered .benefits-center-column{position:relative;display:grid;gap:clamp(20px,4.8vh,48px);z-index:2;min-width:0}
+#benefits.benefits-centered .benefits-center-item{border-top:1px solid #bdac9c;padding:12px 0 0}
+#benefits.benefits-centered .benefits-center-number{color:#9e4d36;font-weight:700;font-size:14px;letter-spacing:.06em}
+#benefits.benefits-centered .benefits-center-item h3{margin:6px 0 8px;line-height:1.13;font-size:clamp(18px,1.65vw,24px);font-weight:700;color:#292522}
+#benefits.benefits-centered .benefits-center-item p{margin:0;color:#504740;font-size:clamp(14px,1.12vw,17px);line-height:1.5}
+#benefits.benefits-centered figure{position:relative;isolation:isolate;width:100%;margin:0;min-width:0;grid-area:auto;align-self:center;justify-self:center;overflow:visible}
+#benefits.benefits-centered figure::before{content:"";display:block;position:absolute;inset:-12px -105px 14px;width:auto;z-index:-1;background:url("media/projects/maranella-kling.webp") 50% 50%/cover;filter:blur(40px);opacity:.28;mask-image:radial-gradient(ellipse,black 25%,rgba(0,0,0,.8) 44%,transparent 75%);pointer-events:none}
+#benefits.benefits-centered figure::after{display:none;content:none}
+#benefits.benefits-centered figure video{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;position:relative;z-index:1;border-radius:4px;background:transparent;cursor:pointer;margin:0}
+#benefits.benefits-centered figure figcaption{position:static;color:#62584f;text-shadow:none;text-align:center;margin:7px 0 0;font-weight:400;pointer-events:none}
+@media(max-width:850px){section#benefits.benefits-centered{--movie-w:min(calc(max(280px,100svh - 230px)*.75),39vw,420px);padding-inline:20px}#benefits.benefits-centered .benefits-center-spread{gap:16px}#benefits.benefits-centered .benefits-center-item h3{font-size:18px}#benefits.benefits-centered .benefits-center-item p{font-size:14px}#benefits.benefits-centered .benefits-center-column{gap:20px}}
+@media(max-width:640px){section#benefits.benefits-centered{--movie-w:min(72vw,56svh);padding-inline:15px}#benefits.benefits-centered .benefits-center-spread{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:18px}#benefits.benefits-centered figure{grid-column:1/-1;grid-row:1;width:var(--movie-w);justify-self:center}#benefits.benefits-centered .benefits-center-column{grid-row:2}#benefits.benefits-centered figure::before{inset:-10px -24px 12px}}
+@media(max-width:360px){#benefits.benefits-centered .benefits-center-spread{grid-template-columns:1fr}#benefits.benefits-centered .benefits-center-column{grid-row:auto}}
+
+/* Soft symmetrical feathering: retain uncropped video and clean central detail. */
+#benefits.benefits-centered figure video{mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.35) 2%,rgba(0,0,0,.82) 5%,black 8%,black 92%,rgba(0,0,0,.82) 95%,rgba(0,0,0,.35) 98%,transparent 100%);border-radius:0}
+
+#benefits .benefits-market-years{font-size:clamp(15px,1.3vw,19px);font-weight:500;line-height:1.35;color:#504740;margin:8px 0 0}
+@media(max-width:640px){
+ #benefits.benefits-centered .benefits-center-spread{grid-template-columns:1fr;gap:18px}
+ #benefits.benefits-centered figure{grid-column:1;grid-row:1}
+ #benefits.benefits-centered .benefits-center-column{grid-row:auto;gap:18px}
+ #benefits.benefits-centered .benefits-center-item p{font-size:16px;line-height:1.5}
+ #benefits.benefits-centered .benefits-center-item h3{font-size:20px}
+}

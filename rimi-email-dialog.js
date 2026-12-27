@@ -1,0 +1,13 @@
+(()=>{"use strict";
+const address="rimi.sale@mail.ru";const subject="Сайт РИМИ: обращение";
+const d=document.createElement("dialog"); d.id="rimi-email-dialog";d.setAttribute("aria-labelledby","rimi-email-title");
+d.innerHTML=`<button type="button" class="rimi-email-close" aria-label="Закрыть">×</button><h2 id="rimi-email-title">Написать в РИМИ</h2><p>Выберите удобный способ связи.</p><p id="rimi-email-address">${address}</p><div class="rimi-email-actions"><a id="rimi-email-mail" target="_blank" rel="noopener noreferrer">Открыть Почту Mail</a><a id="rimi-email-app">Открыть почтовое приложение</a><button type="button" id="rimi-email-copy">Скопировать адрес</button></div><p id="rimi-email-status" role="status" aria-live="polite"></p>`;
+const mail=d.querySelector("#rimi-email-mail"),app=d.querySelector("#rimi-email-app"),status=d.querySelector("#rimi-email-status");
+mail.href="https://e.mail.ru/compose/?to="+encodeURIComponent(address)+"&subject="+encodeURIComponent(subject); app.href="mailto:"+address+"?subject="+encodeURIComponent(subject);
+document.body.append(d);let prior=null,overflow="";
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="mailto:"]');if(!a||d.contains(a)||!a.getAttribute("href").startsWith("mailto:"+address))return;if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||!d.showModal)return;e.preventDefault();if(d.open)return;prior=a;overflow=document.body.style.overflow;status.textContent="";d.showModal();document.body.style.overflow="hidden";});
+d.querySelector(".rimi-email-close").onclick=()=>d.close();
+d.addEventListener("click",e=>{if(e.target!==d)return;const b=d.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)d.close();});
+d.addEventListener("close",()=>{document.body.style.overflow=overflow;if(prior?.isConnected)prior.focus();prior=null;});
+d.querySelector("#rimi-email-copy").onclick=async()=>{try{await navigator.clipboard.writeText(address);status.textContent="Адрес скопирован.";}catch{const sel=getSelection(),range=document.createRange();range.selectNodeContents(d.querySelector("#rimi-email-address"));sel.removeAllRanges();sel.addRange(range);status.textContent="Адрес выделен. Скопируйте его вручную.";}};
+})();

@@ -1,0 +1,57 @@
+:root{--hero-header:84px}
+#hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{
+ --rimi-row-height:44px;height:var(--hero-header);background:#f4f2ee;
+ border-radius:0;box-shadow:none;backdrop-filter:none;animation:none;perspective:none
+}
+#hdr.rimi-header-approved::before,#hdr.rimi-header-approved::after{content:none;display:none}
+#hdr.rimi-header-approved .logo{width:clamp(112px,13vw,185px);height:auto;aspect-ratio:638/139;flex:none}
+#hdr.rimi-header-approved nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,36px)}
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta){
+ display:inline-flex;align-items:center;justify-content:center;min-height:var(--rimi-row-height);
+ height:var(--rimi-row-height);padding:0 clamp(10px,1.4vw,20px);white-space:nowrap;
+ border:0;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none;
+ color:#292522;text-shadow:none;animation:none;transform:none;rotate:none;transition:none
+}
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta)::before,
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta)::after{content:none;display:none}
+#hdr.rimi-header-approved nav a.rimi-glass-link:is(:hover,.on,:focus-visible){
+ text-decoration:underline;text-underline-offset:.32em;color:#292522;background:none;box-shadow:none;
+}
+#hdr.rimi-header-approved a.cta,#hdr.rimi-header-approved a.cta:is(:hover,:focus-visible,:active){
+ border:1px solid #a68f72;border-radius:8px;background:#f2eade;color:#3c3126;box-shadow:none;transform:none
+}
+#hdr.rimi-header-approved a.cta .rimi-cta-label{color:inherit;-webkit-text-stroke:0}
+#hdr.rimi-header-approved a.cta:hover{background:#e8dac7}
+#hdr.rimi-header-approved a.cta .ar,#hdr.rimi-header-approved a.cta i{display:none}
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta):focus-visible{outline:2px solid #69513d;outline-offset:2px}
+@media(min-width:981px) and (max-width:1190px){#hdr.rimi-header-approved nav{gap:10px}#hdr.rimi-header-approved nav a.rimi-glass-link{padding-inline:10px}}
+@media(max-width:980px){ :root{--hero-header:102px}
+ #hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{
+  --rimi-row-height:44px;display:grid;grid-template-columns:1fr auto;
+  grid-template-rows:repeat(2,var(--rimi-row-height));align-content:center;
+  row-gap:5px;padding-inline:clamp(8px,2.4vw,27px)
+ }
+ #hdr.rimi-header-approved .logo{grid-column:1;grid-row:1;width:clamp(82px,26vw,112px)}
+ #hdr.rimi-header-approved a.cta{grid-column:2;grid-row:1}
+ #hdr.rimi-header-approved nav{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:4px}
+ #hdr.rimi-header-approved nav a.rimi-glass-link{display:inline-flex!important;padding-inline:8px;flex:1}
+ #hdr.rimi-header-approved .faq-long{display:none}
+ #hdr.rimi-header-approved .faq-short{display:inline}
+}
+@media(max-width:540px){
+ #hdr.rimi-header-approved nav a.rimi-glass-link,#hdr.rimi-header-approved a.cta{font-size:10px;letter-spacing:.04em;padding-inline:6px}
+}
+@media(max-width:350px){ :root{--hero-header:94px}
+ #hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{--rimi-row-height:40px}
+ #hdr.rimi-header-approved nav a.rimi-glass-link{padding-inline:4px}
+}
+
+@media(min-width:981px) and (max-width:1260px){#hdr.rimi-header-approved nav{gap:5px}#hdr.rimi-header-approved nav a.rimi-glass-link{padding-inline:9px}}
+@media(max-width:385px){#hdr.rimi-header-approved nav a.rimi-glass-link{padding-inline:3px;letter-spacing:0;font-size:9.5px}}
+@media(max-width:540px){
+ #hdr.rimi-header-approved nav a.rimi-glass-link{font-size:12px;letter-spacing:0;padding-inline:3px;min-height:44px;height:44px;flex:0 1 auto}
+ #hdr.rimi-header-approved a.cta{font-size:13px;letter-spacing:0;min-height:44px;height:44px}
+ #hdr.rimi-header-approved nav{gap:4px}
+}
+@media(min-width:390px) and (max-width:540px){#hdr.rimi-header-approved nav a.rimi-glass-link{font-size:13px}}
+@media(max-width:350px){:root{--hero-header:102px}#hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{--rimi-row-height:44px}#hdr.rimi-header-approved nav a.rimi-glass-link{font-size:11.5px;padding-inline:1px}}

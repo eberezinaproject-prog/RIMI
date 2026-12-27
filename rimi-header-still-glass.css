@@ -1,0 +1,333 @@
+@property --rimi-light-x{
+ syntax:"<percentage>";inherits:true;initial-value:-22%;
+}
+#hdr.rimi-header-approved{
+ animation:rimi-one-sweep 9s linear infinite;
+ --rimi-glass-sheen:linear-gradient(112deg,transparent 11%,#556c892b 26%,#fff5 40%,#fff 49%,#fff 54%,#b4c3d964 66%,transparent 87%);
+}
+#hdr.rimi-header-approved::after{
+ animation:none;
+ background:linear-gradient(108deg,transparent 5%,#8d9cb828 23%,#dae2ee91 38%,#fffffff2 51%,#e0e6f476 64%,#9daac42c 78%,transparent 94%) no-repeat;
+ background-size:34% 100%;
+ background-position:calc(var(--rimi-light-x) * 1.52 - 26%) 0;
+}
+#hdr.rimi-header-approved nav .rimi-glass-link{
+ position:relative;overflow:hidden;
+ border:1px solid #aeb9ca;border-radius:6px;
+ background:
+   var(--rimi-glass-sheen) no-repeat,
+   linear-gradient(170deg,#fff 4%,#f8fbffb0 29%,#b9c9df55 49%,#fbfdffc9 54%,#d1dff36b 88%,#f5fbff 100%);
+ background-size:calc(var(--header-width,1440px) * .27) 100%,100% 100%;
+ background-position:calc(var(--header-width,1440px) * var(--rimi-light-x) / 100% - var(--button-left,0px) - var(--header-width,1440px) * .135) 0,0 0;
+ box-shadow:inset 0 1px 1px #fff,inset 0 -2px 3px #718eb155,0 3px 6px #42577326;
+ backdrop-filter:blur(5px) saturate(1.13);
+}
+#hdr.rimi-header-approved nav .rimi-glass-link::before{
+ inset:2px;border-radius:4px;
+ border-top:1px solid #fff9;border-bottom:1px solid #fff7;
+ background:linear-gradient(112deg,transparent 35%,#fff 50%,transparent 65%) no-repeat;
+ background-size:calc(var(--header-width,1440px) * .27) 1px;
+ background-position:calc(var(--header-width,1440px) * var(--rimi-light-x) / 100% - var(--button-left,0px) - var(--header-width,1440px) * .135 - 2px) top;
+}
+@keyframes rimi-one-sweep{
+ 0%,8%{--rimi-light-x:-22%}
+ 76%,100%{--rimi-light-x:122%}
+}
+@media(prefers-reduced-motion:reduce){#hdr.rimi-header-approved{animation:none}}
+
+/* A single scene light supplies both the wide reflection and the refracted button face. */
+#hdr.rimi-header-approved{
+ --rimi-glass-sheen:linear-gradient(116deg,
+   transparent 3%,#38495831 23%,#2936429c 37%,#101924aa 42%,#c6ccd283 44%,#fff 48%,#fff 55%,
+   #454f5e82 58%,#b1bccb54 65%,transparent 84%);
+}
+#hdr.rimi-header-approved::before{
+ background:linear-gradient(180deg,#fff 0%,#fcfcfc 57%,#f1f1f1 100%);
+}
+#hdr.rimi-header-approved::after{
+ background-image:linear-gradient(114deg,transparent 11%,#141b2417 29%,#242d3b39 41%,#fff 52%,#fff 57%,#68737e35 73%,transparent 91%);
+ filter:blur(4px);
+}
+#hdr.rimi-header-approved nav .rimi-glass-link{
+ color:#181a1d;
+ text-shadow:0 1px 2px #fff,0 0 4px #fff,0 0 8px #fff;
+ border-color:#85868b #9e9fa4 #6b6d74;
+ border-radius:7px;
+ background:
+   var(--rimi-glass-sheen) no-repeat,
+   linear-gradient(170deg,#fff 0%,#ffffff66 38%,#fbfcfe33 48%,#ffffff6e 52%,#70788435 91%,#f9fcffcd 100%);
+ background-size:calc(var(--header-width,1440px) * .235) 100%,100% 100%;
+ background-position:calc(var(--header-width,1440px) * var(--rimi-light-x) / 100% - var(--button-left,0px) - var(--header-width,1440px) * .1175 + 13px) 0,0 0;
+ box-shadow:inset 0 2px 3px #fff,inset 2px 0 3px #fff8,inset -2px -3px 4px #3439436e,
+   0 2px 3px #131c2c38,0 6px 12px #1f283820;
+ backdrop-filter:blur(1px) saturate(.82);
+}
+#hdr.rimi-header-approved nav .rimi-glass-link::before{
+ inset:2px;border-radius:5px;border-top:1px solid #fff;border-left:1px solid #fff9;border-bottom:1px solid #e8f4ffd8;
+ background-image:
+   linear-gradient(110deg,transparent 31%,#fff 45%,#fff 57%,transparent 72%),
+   linear-gradient(110deg,transparent 34%,#181e2880 45%,#fff 51%,transparent 68%);
+ background-size:calc(var(--header-width,1440px) * .235) 2px,calc(var(--header-width,1440px) * .235) 2px;
+ background-position:
+   calc(var(--header-width,1440px) * var(--rimi-light-x) / 100% - var(--button-left,0px) - var(--header-width,1440px) * .1175 + 11px) top,
+   calc(var(--header-width,1440px) * var(--rimi-light-x) / 100% - var(--button-left,0px) - var(--header-width,1440px) * .1175 + 11px) bottom;
+}
+
+#hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{height:110px}
+#hdr.rimi-header-approved nav{gap:clamp(12px,2.1vw,30px)}
+#hdr.rimi-header-approved nav .rimi-glass-link{
+ min-height:54px;height:54px;
+ padding-inline:clamp(15px,1.8vw,27px);
+}
+@media(min-width:821px){:root{--hero-header:110px}}
+@media(max-width:820px){
+ #hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{height:80px}
+ #hdr.rimi-header-approved nav{gap:5px}
+ #hdr.rimi-header-approved nav .rimi-glass-link{min-height:44px;height:44px;padding-inline:7px}
+ :root{--hero-header:80px}
+}
+@media(max-width:420px){
+ #hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{height:106px;grid-template-rows:40px 48px;row-gap:5px}
+ :root{--hero-header:106px}
+}
+
+
+#hdr.rimi-header-approved nav .rimi-glass-link{
+ padding-inline:clamp(24px,2.7vw,39px);
+}
+@media(min-width:821px) and (max-width:1099px){
+ #hdr.rimi-header-approved nav{gap:clamp(6px,1vw,12px)}
+ #hdr.rimi-header-approved nav .rimi-glass-link{padding-inline:clamp(18px,2.25vw,25px)}
+}
+@media(min-width:541px) and (max-width:820px){
+ #hdr.rimi-header-approved nav .rimi-glass-link{padding-inline:clamp(8px,1.7vw,14px)}
+}
+@media(max-width:540px){
+ #hdr.rimi-header-approved nav .rimi-glass-link{padding-inline:8px}
+}
+@media(max-width:420px){
+ #hdr.rimi-header-approved nav .rimi-glass-link{padding-inline:clamp(9px,3vw,12px)}
+}
+@media(min-width:421px) and (max-width:700px){
+ #hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{
+  display:grid;grid-template-columns:1fr auto;grid-template-rows:34px 44px;
+  align-content:center;row-gap:2px;
+ }
+ #hdr.rimi-header-approved nav{grid-column:1/-1;grid-row:2;justify-content:space-between}
+ #hdr.rimi-header-approved a.cta{grid-column:2;grid-row:1;min-height:34px;height:34px}
+ #hdr.rimi-header-approved .logo{grid-column:1;grid-row:1}
+}
+
+#hdr.rimi-header-approved nav a.rimi-glass-link,
+#hdr.rimi-header-approved nav a.rimi-glass-link:is(:hover,.on){
+  border-color:transparent;
+  background:transparent;
+  box-shadow:none;
+  text-shadow:none;
+  backdrop-filter:none;
+}
+#hdr.rimi-header-approved nav a.rimi-glass-link::before{
+  inset:-1px;
+  padding:1px;
+  border:0;
+  border-radius:inherit;
+  background:
+    linear-gradient(112deg,transparent 14%,#a1a7b0 29%,#f0f3f6 41%,#fff 48%,#fff 54%,#b4bcc7 62%,#575f6b 73%,transparent 86%) no-repeat,
+    linear-gradient(155deg,#aeb3ba,#717780);
+  background-size:calc(var(--header-width,1440px) * .19) 100%,100% 100%;
+  background-position:calc(var(--header-width,1440px) * var(--rimi-light-x) / 100% - var(--button-left,0px) - var(--header-width,1440px) * .095) 0,0 0;
+  mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  mask-composite:exclude;
+}
+#hdr.rimi-header-approved nav a.rimi-glass-link{overflow:visible}
+
+/* The shadow travels behind the flat cards; the same position drives the bright rim. */
+#hdr.rimi-header-approved::after{
+  background-image:linear-gradient(112deg,transparent 4%,#00000012 16%,#0000009e 31%,#08090aeF 43%,#060708f2 54%,#121315a8 66%,#27292b38 80%,transparent 95%);
+  background-size:34% 100%;
+  filter:blur(11px);
+}
+#hdr.rimi-header-approved nav a.rimi-glass-link,
+#hdr.rimi-header-approved nav a.rimi-glass-link:is(:hover,.on){
+  background:rgba(255,255,255,.62);
+}
+#hdr.rimi-header-approved nav a.rimi-glass-link::before{
+  background-image:
+    linear-gradient(112deg,transparent 13%,#9fa7b0 25%,#f1f3f5 36%,#fff 45%,#fff 61%,#e0e4ea 68%,#9da5ae 77%,transparent 88%),
+    linear-gradient(155deg,#aeb3ba,#717780);
+  background-size:calc(var(--header-width,1440px) * .27) 100%,100% 100%;
+  background-position:calc(var(--header-width,1440px) * var(--rimi-light-x) / 100% - var(--button-left,0px) - var(--header-width,1440px) * .135) 0,0 0;
+}
+
+/* Retain the current paper color and aligned dimensions. */
+:root{--hero-header:110px}
+#hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{
+ --rimi-row-height:54px;
+ --rimi-header-paper:#f2eee8;
+ background:var(--rimi-header-paper);
+}
+#hdr.rimi-header-approved::before{background:none;box-shadow:none}
+#hdr.rimi-header-approved .logo{
+ width:auto;height:var(--rimi-row-height);aspect-ratio:638/139;flex:none;
+}
+#hdr.rimi-header-approved nav a.rimi-glass-link,
+#hdr.rimi-header-approved a.cta{height:var(--rimi-row-height);min-height:var(--rimi-row-height)}
+@media(min-width:981px) and (max-width:1190px){
+ #hdr.rimi-header-approved nav{gap:clamp(7px,1vw,12px)}
+ #hdr.rimi-header-approved nav a.rimi-glass-link{padding-inline:clamp(10px,1.35vw,16px)}
+}
+@media(max-width:980px){
+ :root{--hero-header:110px}
+ #hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{
+   --rimi-row-height:44px;
+   display:grid;grid-template-columns:1fr auto;grid-template-rows:repeat(2,var(--rimi-row-height));
+   align-content:center;row-gap:5px;height:var(--hero-header);padding-inline:clamp(8px,2.4vw,27px);
+ }
+ #hdr.rimi-header-approved .logo{grid-column:1;grid-row:1}
+ #hdr.rimi-header-approved a.cta{grid-column:2;grid-row:1}
+ #hdr.rimi-header-approved nav{grid-column:1/-1;grid-row:2;justify-content:space-between}
+ #hdr.rimi-header-approved nav a.rimi-glass-link{flex:1}
+}
+@media(max-width:350px){
+ #hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{--rimi-row-height:40px;padding-inline:6px}
+ #hdr.rimi-header-approved a.cta{padding-inline:5px}
+ #hdr.rimi-header-approved nav a.rimi-glass-link{padding-inline:5px}
+}
+
+
+/* One soft, rounded shadow behind the glass; warm charcoal rather than black. */
+#hdr.rimi-header-approved::after{
+  background:radial-gradient(
+    ellipse max(110px,21vw) 130px at var(--rimi-light-x) 52%,
+    #302824 0%, #302824f5 33%, #3b312cea 48%,
+    #443933b8 64%, #50443d63 81%, #50443d19 94%, #50443d00 100%);
+  filter:none;
+}
+#hdr.rimi-header-approved nav a.rimi-glass-link,
+#hdr.rimi-header-approved nav a.rimi-glass-link:is(:hover,.on){
+  background:rgba(255,255,255,.35);
+  box-shadow:none;
+  text-shadow:0 0 2px #f2eee8b0;
+}
+@media(prefers-reduced-motion:reduce){
+  #hdr.rimi-header-approved::after{display:none}
+}
+
+/* A stationary glass surface: no header-wide animation layer. */
+#hdr.rimi-header-approved{animation:none}
+#hdr.rimi-header-approved::after{content:none;display:none;animation:none}
+#hdr.rimi-header-approved nav a.rimi-glass-link,
+#hdr.rimi-header-approved nav a.rimi-glass-link:is(:hover,.on,:focus-visible){
+ color:#241f1c;text-shadow:none;
+ border:1px solid #85766b80;
+ border-top-color:#fffdf6;
+ border-bottom-color:#514039a6;
+ background:linear-gradient(154deg,#ffffff70 1%,#ffffff15 38%,#ffffff00 53%,#806d5d16 100%);
+ box-shadow:inset 0 1px 0 #ffffffe0,inset 0 -2px 0 #6c594c28,0 2px 3px #4d3e321e;
+ backdrop-filter:none;
+}
+#hdr.rimi-header-approved nav a.rimi-glass-link::before,
+#hdr.rimi-header-approved nav a.rimi-glass-link::after{content:none;display:none;animation:none}
+#hdr.rimi-header-approved nav a.rimi-glass-link,#hdr.rimi-header-approved a.cta{transition:transform .26s ease,box-shadow .26s ease,background-color .26s ease}
+#hdr.rimi-header-approved nav a.rimi-glass-link:is(:hover,:focus-visible){
+ transform:translateY(-2px);
+ background-color:#ffffff30;
+ box-shadow:inset 0 1px 0 #fff,inset 0 -2px 0 #6c594c38,0 5px 8px #4d3e3238;
+}
+#hdr.rimi-header-approved nav a.rimi-glass-link:focus-visible{outline:2px solid #554134;outline-offset:2px}
+#hdr.rimi-header-approved a.cta:is(:hover,:focus-visible){transform:translateY(-2px)}
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta):active{transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta){transition:none!important;transform:none!important}}
+
+#hdr.rimi-header-approved a.cta{
+ border:1px solid #85766b80;border-top-color:#fffdf6;border-bottom-color:#514039a6;
+ background:linear-gradient(154deg,#ffffff70 1%,#ffffff15 38%,#ffffff00 53%,#806d5d16 100%);
+ box-shadow:inset 0 1px 0 #ffffffe0,inset 0 -2px 0 #6c594c28,0 2px 3px #4d3e321e;
+}
+#hdr.rimi-header-approved a.cta::before,#hdr.rimi-header-approved a.cta::after{content:none;display:none}
+/* A small independent pivot; each control stays centred on its own axis. */
+#hdr.rimi-header-approved nav a.rimi-glass-link:nth-child(1){--pivot-delay:-.4s}
+#hdr.rimi-header-approved nav a.rimi-glass-link:nth-child(2){--pivot-delay:-2.7s}
+#hdr.rimi-header-approved nav a.rimi-glass-link:nth-child(3){--pivot-delay:-1.6s}
+#hdr.rimi-header-approved nav a.rimi-glass-link:nth-child(4){--pivot-delay:-4s}
+#hdr.rimi-header-approved a.cta{--pivot-delay:-3.2s}
+html:not(.preview-intro) #hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta){
+  transform-origin:center;
+  animation:rimi-glass-pivot 5.8s ease-in-out var(--pivot-delay,0s) infinite;
+}
+@keyframes rimi-glass-pivot{
+ 0%,43%,100%{rotate:1 2 .3 0deg}
+ 14%{rotate:1 2 .3 8deg}
+ 29%{rotate:1 2 .3 -6deg}
+}
+html:not(.preview-intro) #hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta):is(:hover,:focus-visible){
+ animation:none;rotate:none;
+}
+@media(prefers-reduced-motion:reduce){html #hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta){animation:none!important;rotate:none!important}}
+
+/* Glass thickness and local reflections, with no passing strip. */
+#hdr.rimi-header-approved{perspective:700px}
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta),
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta):is(:hover,.on,:focus-visible){
+ position:relative;isolation:isolate;overflow:visible;
+ border:1px solid #82706182;border-top-color:#fffdf6;border-left-color:#fffaf0;border-bottom-color:#665246a0;
+ background:linear-gradient(152deg,#fffef2ce 0%,#ffffff66 15%,#ffffff09 41%,#ffffff00 63%,#b5a58d27 100%);
+ box-shadow:inset 0 1px 0 #fff8,inset 0 -1px 0 #fff7,0 5px 10px #49372b2b;
+ transform:perspective(360px) rotateX(16deg) rotateY(-12deg);
+}
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta)::before{
+ content:"";display:block;position:absolute;inset:auto -1px -5px 0;height:5px;pointer-events:none;z-index:-1;
+ border:none;border-right:1px solid #7f695989;border-bottom:1px solid #5d4a3db0;border-radius:0 0 6px 6px;
+ background:linear-gradient(182deg,#e9e1d794,#ad9a884b 45%,#fff7e2a8 72%,#88745eaa);
+ mask:none;box-shadow:none;
+}
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta)::after{
+ content:"";display:block;position:absolute;inset:1px -4px 0 auto;width:4px;pointer-events:none;z-index:-1;
+ border:0;border-right:1px solid #c1a68d83;border-radius:0 5px 5px 0;
+ background:linear-gradient(180deg,#fff8e4df 0%,#dfd0c198 25%,#8d7c6f38 70%,#fff3d969 100%);
+ box-shadow:none;mask:none;
+}
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta):is(:hover,:focus-visible){
+ transform:perspective(360px) translateY(-2px) rotateX(20deg) rotateY(-14deg);
+ box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 #fff8,0 7px 12px #49372b47;
+}
+@media(max-width:680px){
+ #hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta){transform:perspective(420px) rotateX(13deg) rotateY(-10deg)}
+ #hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta)::before{height:4px;bottom:-4px}
+ #hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta)::after{width:3px;right:-3px}
+}
+@media(prefers-reduced-motion:reduce){
+ #hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta){animation:none!important;rotate:none!important}
+}
+
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta),
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta):is(:hover,.on,:focus-visible){
+ background:linear-gradient(114deg,transparent 5%,#fffc 13%,#fff7 15%,transparent 23%),
+            linear-gradient(155deg,#d9e7ee38 0%,#fff4 25%,#fff0 56%,#9fb5c858 100%);
+}
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta)::before{
+ background:linear-gradient(178deg,#657e973b 0%,#b4d7e489 33%,#fffff8ca 61%,#7d93938f 100%);
+}
+
+/* The rectangular face is rendered from the approved 3ds Max glass material. */
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta),
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta):is(:hover,.on,:focus-visible){
+ border-color:transparent;background:transparent;box-shadow:none;
+ transform:perspective(500px) rotateX(5deg) rotateY(-4deg);
+}
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta)::before{
+ content:"";display:block;position:absolute;inset:-1px -2px -5px;width:auto;height:auto;z-index:-1;
+ pointer-events:none;border:0;border-radius:0;box-shadow:none;mask:none;
+ background:url("img/contact/header-glass-02.webp?v=2") center center/100% 100% no-repeat;
+ filter:drop-shadow(0 2px 2px #30251d4d);
+}
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta)::after{content:none;display:none}
+#hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta):is(:hover,:focus-visible){
+ transform:perspective(500px) translateY(-2px) rotateX(9deg) rotateY(-6deg);
+}
+@media(max-width:680px){
+ #hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta)::before{inset:-1px -1px -3px;height:auto;width:auto}
+}
+@media(prefers-reduced-motion:reduce){
+ #hdr.rimi-header-approved :is(nav a.rimi-glass-link,a.cta){rotate:none!important}
+}
