@@ -1,0 +1,10 @@
+.hero-photo-only .rimi-gift{position:absolute;z-index:5;inset:auto;top:clamp(12px,2.4vw,36px);right:clamp(12px,2.4vw,36px);width:clamp(176px,21vw,302px);max-width:45%;margin:0;border:1px solid #fff9;border-radius:12px;overflow:hidden;background:#d8cabd;box-shadow:0 6px 24px #251d1826}
+.rimi-gift video,.rimi-gift img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+.rimi-gift button{position:absolute;bottom:7px;right:7px;width:36px;height:36px;border-radius:50%;border:1px solid #fff9;background:#2e2622de;color:#fff;cursor:pointer;line-height:1;font-size:16px}
+.rimi-gift button[hidden]{display:none}
+.rimi-gift button:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+@media(max-width:680px){.hero-photo-only .rimi-gift{width:clamp(108px,34vw,164px);border-radius:8px;top:10px;right:10px}}
+@media(max-height:500px) and (orientation:landscape){.hero-photo-only .rimi-gift{max-width:min(26%,34vh)}}
+.hero-photo-only .rimi-gift{border:0;border-radius:0;background:transparent;box-shadow:none}
+.rimi-gift button.rimi-gift-hit{inset:17% 15% 11%;width:auto;height:auto;padding:0;border:0;border-radius:12px;background:transparent;color:transparent;cursor:pointer}.rimi-gift button.rimi-gift-hit:focus-visible{outline:2px solid #fff;outline-offset:3px;box-shadow:0 0 0 2px #282018}
+.hero-photo-only .rimi-gift button.rimi-gift-hit:is(:hover,:active){background:transparent;box-shadow:none;translate:none}

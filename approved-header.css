@@ -1,0 +1,41 @@
+/* RIMI white glass header */
+#hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{background:#fff;border-radius:0;box-shadow:0 1px 0 #e7e5e3;isolation:isolate;backdrop-filter:none}
+#hdr.rimi-header-approved::before{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:linear-gradient(180deg,#fff 0%,#fbfcfe 40%,#edf0f5 51%,#fcfdff 74%,#f0f2f6 100%);
+ box-shadow:inset 0 1px 0 #fff,inset 0 -2px 3px #8c9aad40;
+}
+#hdr.rimi-header-approved::after{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:linear-gradient(111deg,transparent 0%,#a7b3c126 26%,#fff 48%,#fff 55%,#a0afc24a 74%,transparent 100%) no-repeat;
+ background-size:44% 100%;background-position:-85% 0;
+ animation:rimi-header-sweep 10s ease-in-out infinite;
+}
+@keyframes rimi-header-sweep{0%,7%{background-position:-85% 0}72%,100%{background-position:190% 0}}
+#hdr.rimi-header-approved nav{align-items:center;gap:clamp(5px,1.8vw,26px)}
+#hdr.rimi-header-approved nav .rimi-glass-link,#hdr.rimi-header-approved a.cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;height:44px;padding:0 clamp(7px,1.3vw,19px);border:1px solid #b7b7bd;border-radius:5px;background:linear-gradient(180deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.80) 51%,rgba(255,255,255,.41) 100%);box-shadow:inset 0 1px 0 #fff,inset 0 -2px 3px rgba(106,106,118,.09),0 1px 2px rgba(0,0,0,.07);color:#29292c;white-space:nowrap;transition:border-color .22s,box-shadow .22s;overflow:visible}
+#hdr.rimi-header-approved nav a.rimi-glass-link{font-size:13px}
+#hdr.rimi-header-approved nav .rimi-glass-link{
+ position:relative;overflow:hidden;border-color:#a1aab8;
+ background:linear-gradient(168deg,#fff 0%,#ffffffb0 46%,#bcc8db52 49%,#ffffff75 59%,#f6fbffb0 100%);
+ box-shadow:inset 0 1px 0 #fff,inset 1px 0 1px #fff,inset 0 -2px 4px #8498ba47,0 2px 4px #53668333;
+ backdrop-filter:blur(4px);
+}
+#hdr.rimi-header-approved nav .rimi-glass-link::before{
+ content:"";position:absolute;pointer-events:none;inset:2px;border-radius:3px;
+ border-top:1px solid #fff;border-bottom:1px solid #ffffffdd;
+}
+#hdr.rimi-header-approved nav .rimi-glass-link::after{display:none}
+#hdr.rimi-header-approved nav .rimi-glass-link:is(:hover,.on),#hdr.rimi-header-approved a.cta:hover{border-color:#66666e;box-shadow:inset 0 1px 0 #fff,inset 0 -2px 3px rgba(106,106,118,.13),0 2px 4px rgba(0,0,0,.09);background-color:rgba(255,255,255,.55)}
+#hdr.rimi-header-approved a.cta,#hdr.rimi-header-approved a.cta:hover,#hdr.rimi-header-approved a.cta:focus-visible,#hdr.rimi-header-approved a.cta:active{border-color:#272729;color:#e74406}
+#hdr.rimi-header-approved a.cta .rimi-cta-label{color:#e74406;-webkit-text-stroke:.34px #181818;paint-order:stroke fill}
+#hdr.rimi-header-approved a.cta i,#hdr.rimi-header-approved a.cta .ar{display:none}
+#hdr.rimi-header-approved :is(.rimi-glass-link,a.cta):focus-visible{outline:2px solid #52525a;outline-offset:3px}
+@media(max-width:980px){#hdr.rimi-header-approved nav .rimi-glass-link{display:inline-flex}#hdr.rimi-header-approved .faq-long{display:none}#hdr.rimi-header-approved .faq-short{display:inline}}
+@media(max-width:540px){#hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{gap:4px;padding-inline:5px}#hdr.rimi-header-approved .logo{width:clamp(48px,15.2vw,78px);flex:none}#hdr.rimi-header-approved nav{gap:3px}#hdr.rimi-header-approved nav .rimi-glass-link,#hdr.rimi-header-approved a.cta{font-size:10px;letter-spacing:.025em;padding-inline:5px;min-height:44px;height:44px}#hdr.rimi-header-approved a.cta .rimi-cta-label{-webkit-text-stroke:.28px #181818}}
+@media(prefers-reduced-motion:reduce){#hdr.rimi-header-approved::after{animation:none;background:none}#hdr.rimi-header-approved :is(.rimi-glass-link,a.cta){transition:none}}
+@media(max-width:980px){#hdr.rimi-header-approved nav a.salon-nav.rimi-glass-link{display:inline-flex!important}}
+
+@media(max-width:980px){#hdr.rimi-header-approved nav a.rimi-contact.rimi-glass-link{display:inline-flex!important}}
+@media(max-width:420px){#hdr.rimi-header-approved,#hdr.rimi-header-approved.solid{display:grid;grid-template-columns:1fr auto;grid-template-rows:40px 44px;align-content:center;height:94px;padding-inline:9px;row-gap:2px}#hdr.rimi-header-approved nav{grid-column:1/-1;grid-row:2;justify-content:space-between}#hdr.rimi-header-approved a.cta{grid-column:2;grid-row:1;min-height:36px;height:36px}#hdr.rimi-header-approved .logo{grid-column:1;grid-row:1}}
+@media(max-width:540px){#hdr.rimi-header-approved nav a.rimi-glass-link{font-size:10px}}

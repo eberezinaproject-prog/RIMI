@@ -1,0 +1,55 @@
+.footer-logo {display:inline-block;width:170px}
+.footer-logo img {display:block;width:100%;height:auto}
+footer .berezina-credit {color:#ddd}
+footer .berezina-mark {filter:grayscale(1) invert(1);mix-blend-mode:screen}
+.rimi-cookie[hidden] {display:none}
+.rimi-cookie {
+  position:fixed; z-index:110; left:50%; bottom:max(14px,env(safe-area-inset-bottom));
+  transform:translateX(-50%); width:min(940px,calc(100% - 24px)); box-sizing:border-box;
+  display:flex; align-items:center; gap:18px; padding:14px 16px;
+  background:#fff; color:#5a575a; border:1px solid #000; border-bottom:3px solid #e74406;
+  border-radius:3px; box-shadow:0 8px 26px #0004; max-height:calc(100svh - 110px); overflow:auto;
+}
+.rimi-cookie p {margin:0;font:400 14px/1.45 Roboto,Arial,sans-serif}
+.rimi-cookie-actions {display:flex;gap:8px;flex-shrink:0}
+.rimi-cookie button {
+  min-height:44px;background:white;color:#000;border:1px solid #000;border-radius:3px;
+  padding:7px 12px;font:700 13px/1.2 "Roboto Condensed",Arial,sans-serif;text-transform:uppercase;cursor:pointer;
+}
+.rimi-cookie button[data-choice="accepted"] {background:#000;color:white}
+.rimi-cookie button:hover {box-shadow:inset 0 -3px #e74406}
+.rimi-cookie button:focus-visible,.rimi-cookie-settings:focus-visible {outline:2px solid #e74406;outline-offset:3px}
+.rimi-cookie-settings {background:none;border:0;color:#ddd;text-decoration:underline;font:inherit;cursor:pointer;padding:7px 0}
+@media(max-width:680px){
+ .rimi-cookie{display:block;padding:11px 12px;max-height:calc(100svh - 100px)}
+ .rimi-cookie p{font-size:13px}
+ .rimi-cookie-actions{margin-top:8px;display:grid;grid-template-columns:1fr 1fr}
+ .rimi-cookie button{font-size:12px;padding-inline:5px}
+}
+
+
+/* The chooser and the shortcut share the same fixed position on every page. */
+.rimi-cookie-hero .rimi-cookie{bottom:max(clamp(92px,13vh,126px),calc(env(safe-area-inset-bottom) + 10px))}
+html.preview-intro .home-page :is(.rimi-cookie,.rimi-cookie-shortcut){visibility:hidden;pointer-events:none}
+.rimi-cookie-shortcut[hidden]{display:none}
+button.rimi-cookie-shortcut{
+ position:fixed;z-index:109;right:max(12px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom));
+ min-height:40px;padding:5px 11px;background:#fff;color:#302824;border:1px solid #85766b;border-radius:4px;
+ box-shadow:0 3px 12px #0002;font:400 12px/1.2 Roboto,sans-serif;cursor:pointer
+}
+.rimi-cookie-hero button.rimi-cookie-shortcut{bottom:max(clamp(92px,13vh,126px),calc(env(safe-area-inset-bottom) + 10px))}
+button.rimi-cookie-shortcut:focus-visible{outline:2px solid #e74406;outline-offset:3px}
+@media (hover:hover) {button.rimi-cookie-shortcut:hover{background:#ffeadf;border-color:#e74406}}
+@media(max-width:680px){
+ .rimi-cookie-hero .rimi-cookie{bottom:max(80px,env(safe-area-inset-bottom));max-height:calc(100svh - 183px)}
+ .rimi-cookie-hero button.rimi-cookie-shortcut{bottom:max(80px,env(safe-area-inset-bottom))}
+ button.rimi-cookie-shortcut{min-height:44px}
+}
+
+.rimi-cookie p a{color:#5d3525;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:680px){
+ .rimi-cookie{padding:9px 10px;gap:8px}
+ .rimi-cookie p{font-size:13px;line-height:1.35}
+ .rimi-cookie-actions{margin-top:7px;gap:6px}
+ .rimi-cookie button{font-size:12px;min-height:44px;line-height:1.15}
+}

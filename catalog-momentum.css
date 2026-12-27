@@ -1,0 +1,112 @@
+.catalog-page{background:#f2eee8}
+.catalog-page main{box-sizing:border-box;min-height:100svh;padding-top:var(--hero-header,110px)}
+.catalog-page .blk{text-align:center;padding:clamp(10px,1.8vh,19px) 0 clamp(24px,4vh,44px)}
+.catalog-page .kick{justify-content:center;margin-bottom:6px}
+:is(.catalog-page,.home-catalog) .tabs{justify-content:center;padding-inline:12px;margin:8px 0 12px}
+:is(.catalog-page,.home-catalog) .tabs button{border:1px solid #85766b;border-radius:5px}
+:is(.catalog-page,.home-catalog) .tabs button.on{background:#302824;border-color:#302824;color:#fff}
+.catalog-page .h1{font-size:clamp(25px,4vw,47px);margin:0 12px 8px}
+.momentum{--card-width:26.3vw;--gap:clamp(5px,.45vw,8px)}
+.momentum-track{width:100%;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab}
+.momentum-track::-webkit-scrollbar{display:none}
+.momentum-track.is-dragging,.momentum-track.is-settling{scroll-snap-type:none;cursor:grabbing}
+.momentum-row{width:max-content;display:flex;align-items:center;gap:var(--gap);padding:12px max(16px,calc((100vw - var(--card-width))/2 - 7px)) 18px;perspective:1200px}
+.momentum-tile{width:var(--card-width);flex:0 0 var(--card-width);position:relative;display:block;height:clamp(248px,min(46svh,34vw),448px);scroll-snap-align:center;text-align:left;color:#fff;user-select:none;-webkit-user-drag:none}
+.momentum-visual{display:block;position:absolute;inset:0;border-radius:8px;overflow:hidden;background:#d3c9bd;box-shadow:0 10px 24px #30282426;transform:translateY(var(--dip,0)) scale(var(--scale,1))}
+.momentum-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(17,13,11,.88) 0%,rgba(17,13,11,.62) 19%,transparent 55%);pointer-events:none}
+.momentum-visual img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.momentum-caption{position:absolute;z-index:2;bottom:clamp(12px,1.8vw,25px);left:clamp(12px,1.55vw,24px);right:clamp(12px,1.55vw,24px);color:#fff;text-shadow:0 1px 5px #0e0a08;pointer-events:none}
+.momentum-caption b{display:block;font:700 clamp(24px,2.4vw,36px)/1.08 "Roboto Condensed",Roboto,sans-serif;overflow-wrap:anywhere}
+.momentum-controls{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:3px}
+.momentum-controls button{display:grid;place-items:center;min-width:44px;min-height:44px;border:1px solid #786c61;border-radius:50%;background:transparent;color:#302824;font:23px Arial,sans-serif;cursor:pointer}
+.momentum-controls button:disabled{opacity:.42;cursor:default}
+.momentum-controls output{min-width:72px;color:#50443d;font:400 14px Roboto,sans-serif;font-variant-numeric:tabular-nums}
+.momentum-hint{margin:clamp(20px,3vh,28px) 20px 0;color:#50443d;font:400 14px/1.5 Roboto,sans-serif}
+.momentum :focus-visible{outline:2px solid #9a351a;outline-offset:3px}
+.momentum-tile:focus-visible{outline-offset:-1px;border-radius:8px}
+@media(max-width:760px){
+ .momentum{--card-width:70vw;--gap:3px}
+ .momentum-tile{height:auto;aspect-ratio:1.25}
+ .momentum-row{padding-inline:calc((100vw - var(--card-width))/2 - 4px)}
+}
+@media(prefers-reduced-motion:reduce){.momentum-visual{transform:none}}
+
+.momentum-visual{transform:perspective(1000px) translateY(var(--dip,0)) rotateY(var(--turn,0deg)) scale(var(--scale,1))}
+#catalog-auto{font-size:15px;margin-left:4px}
+@media(prefers-reduced-motion:reduce){.momentum-visual{transform:none}}
+
+.momentum-track.is-drifting{scroll-snap-type:none}
+.momentum-visual{transform:perspective(1000px) translate3d(var(--tuck,0px),calc(var(--dip,0px) + var(--lift,0px)),var(--depth,0)) rotateY(var(--turn,0deg)) scale(var(--scale,1))}
+.momentum-visual::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(115deg,transparent 30%,#ffffff18 50%,transparent 70%);mix-blend-mode:overlay;transform:translateX(var(--shine,0px))}
+.momentum-dialog-open{overflow:hidden}
+.momentum-modal{padding:0;border:0;border-radius:16px;width:min(1320px,calc(100vw - 32px));max-width:none;max-height:92dvh;overflow:visible;background:transparent;color:#302824}
+.momentum-modal:not([open]){display:none}
+.momentum-modal::backdrop{background:#16110fc2}
+.momentum-modal-shell{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(220px,24vw,296px);min-height:0;max-height:92dvh;overflow:auto;background:#f2eee8;border-radius:16px;box-shadow:0 25px 80px #140d0b72}
+.momentum-modal-photo{height:min(78dvh,760px);background:#292420;overflow:hidden}
+.momentum-modal-photo img{width:100%;height:100%;min-height:0;display:block;object-fit:contain}
+.momentum-modal-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(14px,2vw,24px);gap:8px;min-width:0}
+.momentum-modal-copy>p{margin:0;color:#50443d;font:400 14px/1.38 Roboto,sans-serif}
+.momentum-modal-copy h2{margin:0;font-size:clamp(25px,3vw,39px);line-height:1.08;overflow-wrap:anywhere}
+.momentum-close{position:absolute;z-index:4;right:10px;top:10px;width:44px;height:44px;border:1px solid #85766b;border-radius:50%;background:#f2eee8;color:#302824;cursor:pointer;font:25px Roboto,sans-serif}
+.momentum-modal-views,.momentum-modal-model-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.momentum-modal-views button,.momentum-modal-model-nav button{min-width:44px;min-height:44px;border:1px solid #85766b;padding:5px 9px;border-radius:6px;cursor:pointer;background:transparent;color:#302824;font:400 13px Roboto,sans-serif}
+.momentum-modal-views output{font:400 13px Roboto,sans-serif}
+.momentum-model-more{color:#8e391f;text-decoration:underline;padding:5px 0}
+.momentum-modal :focus-visible{outline:2px solid #9a351a;outline-offset:2px}
+@media(max-width:760px){
+ .momentum-modal-shell{grid-template-columns:1fr;min-height:0}
+ .momentum-modal-photo{height:min(50dvh,480px)}
+ .momentum-modal-copy{padding:14px 16px 18px;gap:7px}
+}
+@media(prefers-reduced-motion:reduce){.momentum-visual{transform:none}}
+
+/* Only the opening photo includes the factory description. */
+.momentum-modal.is-photo-gallery .momentum-modal-shell{grid-template-columns:1fr}
+.momentum-modal.is-photo-gallery .momentum-modal-photo{height:min(81dvh,780px)}
+.momentum-modal.is-photo-gallery .momentum-modal-copy{display:contents}
+.momentum-modal.is-photo-gallery :is(#catalog-model-summary,#realized-project-subtitle),
+.momentum-modal.is-photo-gallery .momentum-model-more,
+.momentum-modal.is-photo-gallery .momentum-modal-model-nav{display:none}
+.momentum-modal.is-photo-gallery :is(#catalog-model-title,#realized-barona-title){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.momentum-modal.is-photo-gallery .momentum-modal-views{justify-content:center;gap:12px;padding:4px 12px}
+@media (max-width:760px){.momentum-modal.is-photo-gallery .momentum-modal-photo{height:min(77dvh,630px)}}
+
+/* The card doubles as the link; the arrow is a decorative cue, not another tab stop. */
+.momentum-visual{isolation:isolate}
+.momentum-tile{cursor:pointer}
+.momentum-track.is-dragging .momentum-tile{cursor:grabbing}
+.momentum-visual img{transform:translate(0,0) scale(1);transition:transform 1s var(--ease)}
+.momentum-glow{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .6s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(255,236,205,.28),rgba(255,236,205,0) 60%)}
+.momentum-visual .momentum-caption{right:calc(clamp(12px,1.55vw,24px) + 52px)}
+.momentum-go{position:absolute;z-index:2;bottom:clamp(12px,1.8vw,25px);right:clamp(12px,1.55vw,24px);width:clamp(35px,3.3vw,46px);aspect-ratio:1;border:1px solid #ffffff83;border-radius:50%;display:grid;place-items:center;pointer-events:none;transition:background .5s,border-color .5s,rotate .6s var(--ease)}
+.momentum-go::before{content:"";width:12px;height:12px;border-top:2px solid #fff;border-right:2px solid #fff;transform:translateX(-2px) rotate(45deg) scale(.8)}
+.momentum-tile:focus-visible .momentum-go{background:var(--red);border-color:var(--red)}
+@media(hover:hover) and (pointer:fine){
+ .momentum-tile.is-pointer-lit .momentum-go{background:var(--red);border-color:var(--red);rotate:-45deg}
+ .momentum-tile.is-pointer-lit .momentum-glow{opacity:1}
+ :is(.catalog-page,body:has(.home-catalog)) :is(.momentum-controls,.momentum-modal-views) button:not(:disabled):hover,:is(.catalog-page,body:has(.home-catalog)) .momentum-modal button.momentum-close:not(:disabled):hover{background:var(--red);border-color:var(--red);color:#fff}
+ :is(.catalog-page,body:has(.home-catalog)) :is(.tabs,.momentum-modal-model-nav) button:not(:disabled):hover{background:#ffeadf;border-color:var(--red);color:#662510}
+ :is(.catalog-page,.home-catalog) .tabs button.on:hover{background:#302824;color:#fff;border-color:var(--red)}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .momentum-visual{transform:perspective(1000px) translate3d(var(--tuck,0px),calc(var(--dip,0px) + var(--lift,0px)),var(--depth,0px)) rotateY(calc(var(--turn,0deg) + var(--hover-ry,0deg))) rotateX(var(--hover-rx,0deg)) scale(var(--scale,1))}
+
+ .momentum-tile.is-pointer-lit img{transform:translate(var(--hover-x,0px),var(--hover-y,0px)) scale(1.10);transition-duration:.8s}
+}
+@media(prefers-reduced-motion:reduce){
+ .momentum-glow{display:none}
+ .momentum-go{transition:none;rotate:none!important}
+ .momentum-visual::before{display:none}
+}
+
+/* Use the same catalog on the home page without applying full-page styles to the rest of the site. */
+section.home-catalog{padding:clamp(18px,2.4vh,30px) 0 clamp(32px,5vh,60px);text-align:center;background:#f2eee8;scroll-margin-top:126px}
+.home-catalog .kick{justify-content:center;margin:0 12px 9px}
+.home-catalog .h2{font-size:clamp(28px,4vw,47px);line-height:1.12;letter-spacing:normal;text-transform:none;margin:0 12px 16px}
+.home-catalog .tabs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.home-catalog .tabs button{min-height:44px;padding:7px 14px;background:transparent;color:#302824;font:500 14px Roboto,Arial,sans-serif}
+.home-catalog .tabs button b{margin-left:8px;opacity:.67}
+.home-catalog .tabs button.on{background:#302824;color:#fff}
+.home-catalog #ttl{font:700 clamp(20px,3vw,34px)/1.16 "Roboto Condensed",Roboto,sans-serif;margin:0 12px 8px;letter-spacing:normal;text-transform:none}
+.home-catalog .tabs button:focus-visible{outline:2px solid #9a351a;outline-offset:3px}

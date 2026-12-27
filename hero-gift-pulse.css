@@ -1,0 +1,13 @@
+#top.hero-photo-only{container-type:size}
+#rimi-pulse-gift{position:absolute;z-index:6;left:calc(50% + max(24vw,42.86cqh));top:23%;width:min(33.6vw,calc((100svh - var(--hero-header,84px)) * .816));aspect-ratio:6/5;display:grid;transform-origin:50% 50%;transform:translate(-50%,-50%) scale(.6075);transition:transform 1.35s cubic-bezier(.27,.58,.21,1),top 1.35s cubic-bezier(.27,.58,.21,1),left 1.35s cubic-bezier(.27,.58,.21,1);pointer-events:none;overflow:visible}
+#rimi-pulse-gift.open{top:45%;transform:translate(-50%,-62.8%) scale(1)}
+#rimi-pulse-gift img{display:block;width:100%;height:auto;grid-area:1/1;transform:scale(.874)}
+#rimi-pulse-gift canvas{position:absolute;width:190%;left:-80%;top:0;height:145%;pointer-events:none}
+#rimi-pulse-gift [hidden]{display:none}
+#rimi-pulse-gift .rimi-pulse-hit,#rimi-pulse-gift .rimi-pulse-hit:is(:hover,:active,:focus){position:absolute;inset:10% 12% 5%;padding:0;min-width:0;min-height:0;pointer-events:auto;cursor:pointer;background:transparent!important;box-shadow:none!important;border:0!important;transform:none!important;translate:none!important;transition:none!important;-webkit-tap-highlight-color:transparent}
+#rimi-pulse-gift .rimi-pulse-hit::before,#rimi-pulse-gift .rimi-pulse-hit::after{content:none!important}
+#rimi-pulse-gift .rimi-pulse-hit:focus-visible{outline:2px solid white;outline-offset:3px;border-radius:12px}
+#rimi-pulse-gift.open .rimi-pulse-hit{inset:14% 12% 5%}
+@media(max-width:760px){#rimi-pulse-gift{width:min(44.8vw,61.6svh)}}
+@container (aspect-ratio < 1/1){#rimi-pulse-gift{left:81%;top:24%;transform:translate(-50%,-50%) scale(.7875)}#rimi-pulse-gift.open{left:75%}}
+@media(prefers-reduced-motion:reduce){#rimi-pulse-gift{transition:none}}
